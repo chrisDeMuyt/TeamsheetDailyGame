@@ -99,7 +99,7 @@ Production-like local check: `docker build -t teamsheet:local .` then
 
 ## Deploying (Fly.io)
 
-- Apps: `teamsheet-daily` (1 shared 512 MB machine, region `ord`, stops when idle) and unmanaged Postgres
+- Apps: `teamsheet-daily` (1 shared 512 MB machine, region `ord`, **suspends** when idle: memory snapshot, resumes fast) and unmanaged Postgres
   `teamsheet-daily-db` (PG 18, **256 MB**, 1 GB volume, attached → `DATABASE_URL` secret). Org `personal`.
   Unrelated suspended app `chitown-living` exists in the org: leave it alone. Budget ≈ $3–5/month.
 - Deploy from the repo root: `~/.fly/bin/flyctl.exe deploy --ha=false --remote-only` (**`--ha=false` or Fly adds a 2nd machine**).
@@ -108,7 +108,7 @@ Production-like local check: `docker build -t teamsheet:local .` then
   `hard_limit = 250` concurrent requests. If flyctl says "missing third-party discharge token": `flyctl auth login`.
 - Free IPs only (shared v4 + v6). If a first deploy ever fails to allocate IPs: `fly ips allocate-v4 --shared` / `allocate-v6`.
 - Huge migrations can crash the 256 MB Postgres (V5 did once; the app retried and recovered within a minute). Keep data migrations small; user declined upsizing.
-- Verify after deploy: `curl https://teamsheet-daily.fly.dev/api/puzzle/today`; first request after idle takes ~10s (cold start).
+- Verify after deploy: `curl https://teamsheet-daily.fly.dev/api/puzzle/today`; first request after idle resumes from suspend (was ~10s cold start with "stop").
 - Analytics: see "Statistics / analytics" above (`bash deploy/beta-stats.sh`).
 - No backups configured beyond Fly's volume snapshots; no CI yet.
 
