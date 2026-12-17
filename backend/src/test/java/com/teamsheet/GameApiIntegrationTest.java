@@ -331,6 +331,8 @@ class GameApiIntegrationTest {
     void upToThreeOptions() throws Exception {
         JsonNode john = suggestAll("John", null);
         assertThat(john.size()).isEqualTo(3);
+        // day 1 = Liverpool 2005: the line-up's John first, then the best-known John (not the shortest name)
+        assertThat(names(john).subList(0, 2)).containsExactly("John Arne Riise", "John Terry");
         assertThat(names(john)).doesNotHaveDuplicates();
         JsonNode mikel = suggestAll("john obi mikel", null);
         assertThat(mikel.get(0).get("name").asText()).isEqualTo("John Obi Mikel");
