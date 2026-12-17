@@ -89,6 +89,11 @@ cd frontend && npm start                               # ng serve on :4200, prox
 cd backend && ./mvnw test                              # 72 tests, needs Docker
 cd frontend && npx ng test --watch=false               # 37 tests
 ```
+**Checking layout on phones** (do this for every UI change, before reporting it): with the backend and `npm start`
+running, serve `frontend/tools/phone-preview.html` (`cd frontend/tools && python -I -m http.server 8099 --bind 127.0.0.1`)
+and open `http://127.0.0.1:8099/phone-preview.html` in Chrome: the app in iPhone 390×844, Android 360×780 and iPhone SE
+375×667 frames (zoom the page out to see them whole).
+
 Production-like local check: `docker build -t teamsheet:local .` then
 `docker run -p 8081:8080 -e DATABASE_URL='postgres://teamsheet:dev@host.docker.internal:5433/teamsheet?sslmode=disable' teamsheet:local`.
 

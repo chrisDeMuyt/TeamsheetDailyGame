@@ -1,0 +1,20 @@
+<!doctype html>
+<!--
+  Phone preview for layout checks: shows the local app (ng serve on localhost:4200) in three real phone viewports.
+  Chrome won't shrink to phone size via the extension, and file:// pages can't be opened by it, so serve this file:
+    cd frontend/tools && python -I -m http.server 8099 --bind 127.0.0.1
+  then open http://127.0.0.1:8099/phone-preview.html (zoom the page out, e.g. document.body.style.zoom = '0.68', to see
+  the frames whole). See CLAUDE.md "Checking layout on phones".
+-->
+<html><head><meta charset="utf-8"><title>Phone preview</title>
+<style>
+  body { margin: 0; padding: 16px; background: #222; color: #ddd; font: 14px system-ui; display: flex; gap: 24px; align-items: flex-start; }
+  figure { margin: 0; }
+  iframe { border: 2px solid #555; border-radius: 24px; background: #000; display: block; }
+  figcaption { text-align: center; margin-top: 6px; }
+</style></head>
+<body>
+  <figure><iframe src="http://localhost:4200/" width="390" height="844"></iframe><figcaption>iPhone 390×844</figcaption></figure>
+  <figure><iframe src="http://localhost:4200/" width="360" height="780"></iframe><figcaption>Android 360×780</figcaption></figure>
+  <figure><iframe src="http://localhost:4200/" width="375" height="667"></iframe><figcaption>iPhone SE 375×667</figcaption></figure>
+</body></html>

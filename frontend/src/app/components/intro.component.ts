@@ -17,6 +17,8 @@ import { ChangeDetectionStrategy, Component, ElementRef, afterNextRender, input,
       </div>
       <p class="tagline">The daily football lineup quiz</p>
 
+      <!-- The pitch fills the space between the title and the buttons and sits in its middle (no big gap on tall phones) -->
+      <div class="hero">
       <svg class="pitch" viewBox="0 0 200 270" role="img" aria-label="Teamsheet: a football pitch with three players highlighted">
         <rect x="4" y="4" width="192" height="262" rx="14" fill="var(--pitch)" />
         <g fill="none" stroke="rgba(242,244,241,0.35)" stroke-width="1.5">
@@ -37,6 +39,7 @@ import { ChangeDetectionStrategy, Component, ElementRef, afterNextRender, input,
           }
         </g>
       </svg>
+      </div>
 
       <dialog #help class="help" aria-labelledby="help-title" (click)="backdropClose($event)" (close)="helpOpen.set(false)">
         <h2 id="help-title">How to play</h2>
@@ -82,7 +85,15 @@ import { ChangeDetectionStrategy, Component, ElementRef, afterNextRender, input,
     }
     .num { font-family: var(--font-head); font-size: 22px; font-weight: 600; color: var(--accent); }
     .tagline { margin: -6px 0 0; color: var(--muted); font-size: 16px; }
-    .pitch { width: min(52vw, 210px); height: auto; filter: drop-shadow(0 10px 24px rgba(0,0,0,0.35)); }
+    .hero {
+      flex: 1;                 /* takes all the height between the tagline and the buttons... */
+      width: 100%;
+      display: flex;
+      align-items: center;     /* ...and centres the pitch in it */
+      justify-content: center;
+    }
+    /* grows on tall phones (30% of the screen height), never wider than 64% of the width */
+    .pitch { width: min(64vw, 280px, 30dvh); height: auto; filter: drop-shadow(0 10px 24px rgba(0,0,0,0.35)); }
     .lit { transform-box: fill-box; transform-origin: center; animation: pop 600ms cubic-bezier(.2,1.4,.4,1) both; }
     @keyframes pop { 0% { transform: scale(0); } 70% { transform: scale(1.2); } 100% { transform: scale(1); } }
     .how { width: 100%; max-width: 360px; min-height: 48px; font-size: 17px; }
@@ -122,7 +133,6 @@ import { ChangeDetectionStrategy, Component, ElementRef, afterNextRender, input,
     @media (prefers-reduced-motion: reduce) { .rules li { animation-duration: 1ms; animation-delay: 0ms !important; } }
     .streak { margin: 0; color: var(--accent); font-weight: 600; }
     .actions {
-      margin-top: auto;
       width: 100%;
       max-width: 360px;
       display: flex;
