@@ -38,8 +38,6 @@ import { ChangeDetectionStrategy, Component, ElementRef, afterNextRender, input,
         </g>
       </svg>
 
-      <button type="button" class="btn-ghost how" (click)="openHelp()" aria-haspopup="dialog">How to play</button>
-
       <dialog #help class="help" aria-labelledby="help-title" (click)="backdropClose($event)" (close)="helpOpen.set(false)">
         <h2 id="help-title">How to play</h2>
         @if (helpOpen()) {
@@ -52,13 +50,16 @@ import { ChangeDetectionStrategy, Component, ElementRef, afterNextRender, input,
         <button type="button" class="btn-primary close" (click)="closeHelp()">Got it</button>
       </dialog>
 
-      @if (streak() > 1) {
-        <p class="streak">🔥 {{ streak() }}-day streak. Keep it going</p>
-      }
-
-      <button #startBtn type="button" class="btn-primary start" [disabled]="busy()" (click)="start.emit()">
-        {{ busy() ? 'Loading…' : 'Start' }}
-      </button>
+      <!-- Streak, How to play and Start stay together at the bottom (no gap between the two buttons) -->
+      <div class="actions">
+        @if (streak() > 1) {
+          <p class="streak">🔥 {{ streak() }}-day streak. Keep it going</p>
+        }
+        <button type="button" class="btn-ghost how" (click)="openHelp()" aria-haspopup="dialog">How to play</button>
+        <button #startBtn type="button" class="btn-primary start" [disabled]="busy()" (click)="start.emit()">
+          {{ busy() ? 'Loading…' : 'Start' }}
+        </button>
+      </div>
     </section>
   `,
   styles: `
@@ -120,7 +121,17 @@ import { ChangeDetectionStrategy, Component, ElementRef, afterNextRender, input,
     @keyframes reveal { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
     @media (prefers-reduced-motion: reduce) { .rules li { animation-duration: 1ms; animation-delay: 0ms !important; } }
     .streak { margin: 0; color: var(--accent); font-weight: 600; }
-    .start { margin-top: auto; width: 100%; max-width: 360px; min-height: 56px; font-size: 19px; }
+    .actions {
+      margin-top: auto;
+      width: 100%;
+      max-width: 360px;
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 10px;
+    }
+    .streak { text-align: center; }
+    .start { width: 100%; min-height: 56px; font-size: 19px; }
   `,
 })
 export class IntroComponent {
