@@ -47,15 +47,38 @@ describe('App', () => {
     expect(el.textContent).not.toContain('Liverpool');
     expect(el.querySelector('app-pitch')).toBeNull();
     expect(api.createPlay).not.toHaveBeenCalled();
-    const start = el.querySelector<HTMLButtonElement>('app-intro button')!;
+    const start = el.querySelector<HTMLButtonElement>('app-intro button.start')!;
     expect(start.textContent?.trim()).toBe('Start');
+  });
+
+  it('How to play opens an overlay with the three rules and closes back to the Start screen', async () => {
+    // jsdom may not implement <dialog>: give it the minimum
+    const proto = HTMLDialogElement.prototype as HTMLDialogElement & Record<string, unknown>;
+    if (typeof proto.showModal !== 'function') {
+      proto.showModal = function (this: HTMLDialogElement) { this.setAttribute('open', ''); };
+      proto.close = function (this: HTMLDialogElement) { this.removeAttribute('open'); this.dispatchEvent(new Event('close')); };
+    }
+    const fixture = TestBed.createComponent(App);
+    const el = fixture.nativeElement as HTMLElement;
+    await stable(fixture, () => expect(el.querySelector('app-intro')).toBeTruthy());
+    expect(el.querySelectorAll('.rules li')).toHaveLength(0);          // no rule cards on the page itself
+    const how = el.querySelector<HTMLButtonElement>('app-intro button.how')!;
+    expect(how.textContent?.trim()).toBe('How to play');
+    how.click();
+    await stable(fixture, () => expect(el.querySelectorAll('.rules li')).toHaveLength(3));
+    expect(el.querySelector('dialog.help')?.hasAttribute('open')).toBe(true);
+    expect(el.querySelector('.rules')?.textContent).toContain('1 minute per guess');
+    el.querySelector<HTMLButtonElement>('dialog.help .close')!.click();
+    await stable(fixture, () => expect(el.querySelector('dialog.help')?.hasAttribute('open')).toBe(false));
+    expect(el.querySelector('app-intro button.start')).toBeTruthy();
+    expect(api.createPlay).not.toHaveBeenCalled();
   });
 
   it('Start reveals the lineup (positions only) and the guess form', async () => {
     const fixture = TestBed.createComponent(App);
     const el = fixture.nativeElement as HTMLElement;
-    await stable(fixture, () => expect(el.querySelector('app-intro button')).toBeTruthy());
-    el.querySelector<HTMLButtonElement>('app-intro button')!.click();
+    await stable(fixture, () => expect(el.querySelector('app-intro button.start')).toBeTruthy());
+    el.querySelector<HTMLButtonElement>('app-intro button.start')!.click();
     await stable(fixture, () => expect(el.querySelector('app-pitch')).toBeTruthy());
 
     expect(el.querySelectorAll('app-pitch app-spot')).toHaveLength(11);
@@ -72,8 +95,8 @@ describe('App', () => {
   it('a non-exact name shows up to three "Did you mean" buttons', async () => {
     const fixture = TestBed.createComponent(App);
     const el = fixture.nativeElement as HTMLElement;
-    await stable(fixture, () => expect(el.querySelector('app-intro button')).toBeTruthy());
-    el.querySelector<HTMLButtonElement>('app-intro button')!.click();
+    await stable(fixture, () => expect(el.querySelector('app-intro button.start')).toBeTruthy());
+    el.querySelector<HTMLButtonElement>('app-intro button.start')!.click();
     await stable(fixture, () => expect(el.querySelector('#guess-text')).toBeTruthy());
 
     const input = el.querySelector<HTMLInputElement>('#guess-text')!;

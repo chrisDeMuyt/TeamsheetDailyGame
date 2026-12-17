@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, ElementRef, afterNextRender, input, output, viewChild } from '@angular/core';
+import { ChangeDetectionStrategy, Component, ElementRef, afterNextRender, input, output, signal, viewChild } from '@angular/core';
 
 /**
  * Start screen. Shown before anything about today's match is loaded, so the team stays hidden and the
@@ -38,11 +38,19 @@ import { ChangeDetectionStrategy, Component, ElementRef, afterNextRender, input,
         </g>
       </svg>
 
-      <ul class="rules">
-        <li><span aria-hidden="true">⚽</span> Name 3 players from one famous match lineup</li>
-        <li><span aria-hidden="true">⏱️</span> 1 minute per guess. The clock starts after kick-off</li>
-        <li><span aria-hidden="true">💎</span> Rarer picks score more. Subs who came on score an additional +15</li>
-      </ul>
+      <button type="button" class="btn-ghost how" (click)="openHelp()" aria-haspopup="dialog">How to play</button>
+
+      <dialog #help class="help" aria-labelledby="help-title" (click)="backdropClose($event)" (close)="helpOpen.set(false)">
+        <h2 id="help-title">How to play</h2>
+        @if (helpOpen()) {
+          <ol class="rules">
+            @for (r of rules; track r.icon) {
+              <li [style.animation-delay.ms]="300 + $index * 700"><span class="icon" aria-hidden="true">{{ r.icon }}</span>{{ r.text }}</li>
+            }
+          </ol>
+        }
+        <button type="button" class="btn-primary close" (click)="closeHelp()">Got it</button>
+      </dialog>
 
       @if (streak() > 1) {
         <p class="streak">🔥 {{ streak() }}-day streak. Keep it going</p>
@@ -76,26 +84,41 @@ import { ChangeDetectionStrategy, Component, ElementRef, afterNextRender, input,
     .pitch { width: min(52vw, 210px); height: auto; filter: drop-shadow(0 10px 24px rgba(0,0,0,0.35)); }
     .lit { transform-box: fill-box; transform-origin: center; animation: pop 600ms cubic-bezier(.2,1.4,.4,1) both; }
     @keyframes pop { 0% { transform: scale(0); } 70% { transform: scale(1.2); } 100% { transform: scale(1); } }
+    .how { width: 100%; max-width: 360px; min-height: 48px; font-size: 17px; }
+    .help {
+      background: var(--panel);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      width: min(92vw, 380px);
+    }
+    .help::backdrop { background: rgba(0, 0, 0, 0.6); }
+    .help h2 { font-size: 22px; margin: 0 0 14px; }
     .rules {
       list-style: none;
-      margin: 0;
+      margin: 0 0 18px;
       padding: 0;
       display: flex;
       flex-direction: column;
       gap: 10px;
       text-align: left;
-      width: 100%;
-      max-width: 360px;
-      font-size: 15px;
+      font-size: 16px;
     }
     .rules li {
       display: flex;
-      gap: 10px;
+      gap: 12px;
       align-items: flex-start;
-      background: var(--panel);
+      background: var(--bg);
       border-radius: 12px;
-      padding: 10px 14px;
+      padding: 12px 14px;
+      opacity: 0;
+      animation: reveal 500ms ease-out forwards;
     }
+    .icon { font-size: 20px; line-height: 1.2; }
+    .close { width: 100%; min-height: 48px; }
+    @keyframes reveal { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { .rules li { animation-duration: 1ms; animation-delay: 0ms !important; } }
     .streak { margin: 0; color: var(--accent); font-weight: 600; }
     .start { margin-top: auto; width: 100%; max-width: 360px; min-height: 56px; font-size: 19px; }
   `,
@@ -112,7 +135,29 @@ export class IntroComponent {
   ];
   protected readonly lit: [number, number][] = [[75, 206], [100, 160], [100, 70]]; // 8 + 3 = 11
 
+  /** Shown one by one in the "How to play" overlay. */
+  protected readonly rules = [
+    { icon: '⚽', text: 'Name 3 players from one famous match lineup' },
+    { icon: '⏱️', text: '1 minute per guess. The clock starts after kick-off' },
+    { icon: '💎', text: 'Rarer picks score more. Subs who came on score an additional +15' },
+  ];
+  protected readonly helpOpen = signal(false);
+
   private readonly startBtn = viewChild.required<ElementRef<HTMLButtonElement>>('startBtn');
+  private readonly help = viewChild.required<ElementRef<HTMLDialogElement>>('help');
+
+  openHelp(): void {
+    this.helpOpen.set(true);   // re-renders the list, so the rules animate in each time it opens
+    this.help().nativeElement.showModal();
+  }
+
+  closeHelp(): void {
+    this.help().nativeElement.close();
+  }
+
+  protected backdropClose(e: MouseEvent): void {
+    if (e.target === this.help().nativeElement) this.closeHelp();
+  }
 
   constructor() {
     afterNextRender(() => this.startBtn().nativeElement.focus());
