@@ -45,8 +45,8 @@ export class GameStore {
   readonly reveal = signal<Reveal | null>(null);
   readonly feedback = signal<Feedback | null>(null);
   readonly submitting = signal(false);
-  /** The "Did you mean" player offered after a non-exact Enter. */
-  readonly suggestion = signal<PlayerOption | null>(null);
+  /** The "Did you mean" players (up to 3) offered after a non-exact Enter. */
+  readonly suggestions = signal<PlayerOption[]>([]);
   /** Slot that was just hit, for the pop animation. */
   readonly poppedSlot = signal<number | null>(null);
 
@@ -147,8 +147,8 @@ export class GameStore {
   }
 
   /**
-   * Enter / Submit with typed text. An exact full name is guessed straight away; otherwise we offer one
-   * "Did you mean" (no guess used). Returns the guess result, or null if no guess was made.
+   * Enter / Submit with typed text. An exact full name is guessed straight away; otherwise we offer up to three
+   * "Did you mean" options (no guess used). Returns the guess result, or null if no guess was made.
    */
   async submitText(text: string): Promise<GuessResultType | null> {
     const typed = text.trim();
@@ -158,35 +158,34 @@ export class GameStore {
       return null;
     }
     this.submitting.set(true);
-    let option: PlayerOption | null;
+    let options: PlayerOption[];
     try {
-      option = await this.api.suggest(typed);
+      options = await this.api.suggest(typed, this.playId());
     } catch {
       this.feedback.set({ kind: 'error', text: "Couldn't check that name. Try again." });
       return null;
     } finally {
       this.submitting.set(false);
     }
-    if (!option) {
-      this.suggestion.set(null);
+    if (!options.length) {
+      this.suggestions.set([]);
       this.feedback.set({ kind: 'notfound', text: `No player called "${typed}". Guess not used.` });
       return null;
     }
-    if (option.exact) return this.submitPlayer(option);
-    this.suggestion.set(option);
+    if (options[0].exact) return this.submitPlayer(options[0]);
+    this.suggestions.set(options);
     this.feedback.set({ kind: 'suggest', text: 'Not an exact name. Guess not used yet.' });
     return null;
   }
 
-  /** Tap on "Did you mean". */
-  async pickSuggestion(): Promise<GuessResultType | null> {
-    const s = this.suggestion();
-    return s ? this.submitPlayer(s) : null;
+  /** Tap on one of the "Did you mean" options. */
+  async pickSuggestion(option: PlayerOption): Promise<GuessResultType | null> {
+    return this.suggestions().some((s) => s.id === option.id) ? this.submitPlayer(option) : null;
   }
 
-  /** The user edited the text: an old suggestion no longer applies. */
+  /** The user edited the text: old suggestions no longer apply. */
   clearSuggestion(): void {
-    this.suggestion.set(null);
+    this.suggestions.set([]);
   }
 
   submitPlayer(option: PlayerOption): Promise<GuessResultType | null> {
@@ -204,7 +203,7 @@ export class GameStore {
     this.submitting.set(true);
     try {
       const { body, serverNow } = await call(id);
-      this.suggestion.set(null);
+      this.suggestions.set([]);
       this.apply(body, text, serverNow);
       return body.result;
     } catch (e) {

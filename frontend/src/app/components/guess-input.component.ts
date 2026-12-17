@@ -1,5 +1,5 @@
 import {
-  ChangeDetectionStrategy, Component, ElementRef, computed, input, model, output, viewChild,
+  ChangeDetectionStrategy, Component, ElementRef, computed, input, model, output, viewChild, viewChildren,
 } from '@angular/core';
 import { PlayerOption } from '../api/models';
 import { Feedback } from '../state/game-store';
@@ -7,7 +7,7 @@ import { formatClock } from '../state/view';
 
 /**
  * Name box + countdown bar. Enter or Submit sends the text; if it isn't an exact full name the parent shows
- * one "Did you mean" button underneath, and tapping that is the guess.
+ * up to three "Did you mean" buttons underneath, and tapping one is the guess.
  */
 @Component({
   selector: 'app-guess-input',
@@ -35,11 +35,13 @@ import { formatClock } from '../state/view';
         <button type="submit" class="btn-primary" [disabled]="busy() || !text().trim()">Submit</button>
       </div>
 
-      @if (suggestion(); as s) {
-        <div class="suggest">
+      @if (suggestions().length) {
+        <div class="suggest" role="group" aria-label="Did you mean">
           <span class="suggest-label">Did you mean</span>
-          <button #suggestBtn type="button" class="suggest-btn" [disabled]="busy()"
-                  (click)="suggestionPicked.emit()">{{ s.name }}?</button>
+          @for (s of suggestions(); track s.id) {
+            <button #suggestBtn type="button" class="suggest-btn" [disabled]="busy()"
+                    (click)="suggestionPicked.emit(s)">{{ s.name }}?</button>
+          }
         </div>
       }
 
@@ -74,9 +76,9 @@ import { formatClock } from '../state/view';
     button { min-height: 52px; font-size: 17px; padding: 0 22px; }
     .suggest {
       display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 8px;
       background: var(--panel);
       border-radius: 12px;
       padding: 8px 10px 8px 14px;
@@ -84,7 +86,6 @@ import { formatClock } from '../state/view';
     }
     .suggest-label { color: var(--muted); font-size: 15px; }
     .suggest-btn {
-      flex: 1;
       min-height: var(--touch);
       background: transparent;
       color: var(--accent);
@@ -109,10 +110,10 @@ export class GuessInputComponent {
   readonly totalMs = input(60_000);
   readonly busy = input(false);
   readonly feedback = input<Feedback | null>(null);
-  readonly suggestion = input<PlayerOption | null>(null);
+  readonly suggestions = input<PlayerOption[]>([]);
   readonly text = model('');
   readonly submitted = output<string>();
-  readonly suggestionPicked = output<void>();
+  readonly suggestionPicked = output<PlayerOption>();
   /** The user changed the text (an old "Did you mean" no longer applies). */
   readonly edited = output<void>();
 
@@ -136,15 +137,15 @@ export class GuessInputComponent {
     this.submitted.emit(t);
   }
 
-  private readonly suggestBtn = viewChild<ElementRef<HTMLButtonElement>>('suggestBtn');
+  private readonly suggestBtns = viewChildren<ElementRef<HTMLButtonElement>>('suggestBtn');
 
   focus(): void {
     this.box().nativeElement.focus();
   }
 
-  /** Move to the "Did you mean" button once it renders (also drops the phone keyboard so it's visible). */
+  /** Move to the first "Did you mean" button once it renders (also drops the phone keyboard so they're visible). */
   focusSuggestion(): void {
-    setTimeout(() => this.suggestBtn()?.nativeElement.focus());
+    setTimeout(() => this.suggestBtns()[0]?.nativeElement.focus());
   }
 
   select(): void {

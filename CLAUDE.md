@@ -15,7 +15,7 @@ Rarer picks score more. Live at **https://teamsheet-daily.fly.dev** · repo `chr
 - 6 medium-confidence drafts left in `teamsheet-drafts.json` (open questions in each match's `flags`); 4 of them
   (Alavés, South Korea, Saudi Arabia, Morocco) are the obscure kind — probably shelve rather than promote.
 - ~5,000 extra players (Wikidata) back the "Did you mean" suggestions.
-- Tests: backend 69 (JUnit + Testcontainers), frontend 34 (Vitest). Both must pass before a deploy.
+- Tests: backend 71 (JUnit + Testcontainers), frontend 34 (Vitest). Both must pass before a deploy.
 
 ## Statistics / analytics (how to check how the game is doing)
 
@@ -44,7 +44,7 @@ bash deploy/beta-stats.sh          # from the repo root; in a Claude Code chat: 
 | Picks | 3 per day, **60s each**, server-side clock (+2s network grace), duplicates blocked (don't use a guess) |
 | Start | Start screen first. Today's match isn't fetched until Start; then a 5s kickoff transition (team → match & date → scoreline), and only after it is the play/clock created |
 | Daily reset | Midnight **US Central** (`teamsheet.game.puzzle-zone: America/Chicago`) |
-| Guessing | Guesses are players. Enter submits only an **exact full name**; anything else shows one **"Did you mean: X?"** (best match across ALL players, never scoped to today) and tapping it is the guess. Unknown names/suggestions don't use a guess. A picked player whose name is an alias of exactly one lineup player counts as that player (duplicate-row backstop) |
+| Guessing | Guesses are players. Enter submits only an **exact full name**; anything else shows up to **three "Did you mean" options** (searched across ALL players; on an equally good match, today's line-up players come first, so a same-name player in the line-up wins; user decision 2026-12-17, accepting the small hint) and tapping one is the guess. Unknown names/suggestions don't use a guess. A picked player whose name is an alias of exactly one lineup player counts as that player (duplicate-row backstop) |
 | Scoring | Tier by pick %: 40%+ = 10 Tap-in, 15–40 = 30 Solid Shout, 5–15 = 60 Proper Fan, 1–5 = 85 Hidden Gem, <1 = 100 Cult Hero; **+15 for subs** |
 | Cold start | Until 200 finished plays of a puzzle: its lineup is ranked best-known first (`seed_rarity`, then fame, starters before subs) and split ≈20/30/25/15/10% into the 5 tiers, **at least one per tier** (`ScoringService.tierCounts`; 15 players → 3/5/4/2/1). Each player shows his tier's representative pick % (50/25/10/3/0.5). After 200: real pick % |
 | UI | Title "TEAMSHEET #7: Team", line below "Champions League Final · date"; card with scoreline ("Chelsea 1–1 Bayern Munich (aet, 4–3 pens)"). Pitch slots show position, then **short name** when guessed; the guess list below shows **full names** |
@@ -82,7 +82,7 @@ schema.sql             original schema (= V1)
 docker compose up -d                                   # Postgres 16 on localhost:5433
 cd backend && ./mvnw spring-boot:run                   # API on :8080, Flyway applies all migrations
 cd frontend && npm start                               # ng serve on :4200, proxies /api -> :8080
-cd backend && ./mvnw test                              # 69 tests, needs Docker
+cd backend && ./mvnw test                              # 71 tests, needs Docker
 cd frontend && npx ng test --watch=false               # 34 tests
 ```
 Production-like local check: `docker build -t teamsheet:local .` then
@@ -217,7 +217,7 @@ duplicates). To load a refreshed list, write a **new** migration (the generator 
 | `GET /api/plays/today?anonId=` | puzzle # + this device's play if Start was pressed (never creates one) |
 | `GET /api/puzzle/today` | #, team, opponent, result, competition, date, formation, slots (position + coords only, **no names**) |
 | `POST /api/plays` `{anonId}` | Start: playId, clock starts (idempotent per device/day; resume returns guesses) |
-| `GET /api/players/suggest?q=` | one `{id, name, exact}` across all players, or 204 (<2 chars / no match) |
+| `GET /api/players/suggest?q=&playId=` | up to 3 `[{id, name, exact}]`, line-up players (of that play, else today) first on equal match quality; 204 (<2 chars / no match) |
 | `POST /api/plays/{id}/guesses` `{playerId}` (or `{text:""}` = timeout) | hit / miss / duplicate / timeout + slot, name, shortName, sub, tier, points |
 | `GET /api/plays/{id}/reveal` | full pool with pick %, your picks, total (409 until guess 3) |
 

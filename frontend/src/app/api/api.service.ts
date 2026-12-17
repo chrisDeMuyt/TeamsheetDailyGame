@@ -23,11 +23,13 @@ export class ApiService {
   }
 
   /** The single "Did you mean" player for typed text, or null if nothing matches. */
-  async suggest(q: string): Promise<PlayerOption | null> {
+  /** Up to 3 "Did you mean" options, line-up players first on an equal match ([] when nothing matches). */
+  async suggest(q: string, playId?: string | null): Promise<PlayerOption[]> {
+    const params: Record<string, string> = playId ? { q, playId } : { q };
     const res = await firstValueFrom(
-      this.http.get<PlayerOption>('/api/players/suggest', { params: { q }, observe: 'response' }),
+      this.http.get<PlayerOption[]>('/api/players/suggest', { params, observe: 'response' }),
     );
-    return res.status === 204 ? null : res.body;
+    return res.status === 204 || !res.body ? [] : res.body;
   }
 
   guessPlayer(playId: string, playerId: number): Promise<Timed<GuessResult>> {

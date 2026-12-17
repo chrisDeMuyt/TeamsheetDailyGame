@@ -294,9 +294,48 @@ class GameApiIntegrationTest {
 
     // ---------------------------------------------------------------- "Did you mean" + Start screen
 
+    /** The top "Did you mean" option, or null on 204. */
     private JsonNode suggest(String q) throws Exception {
-        var res = mvc.perform(get("/api/players/suggest").param("q", q)).andReturn().getResponse();
+        JsonNode all = suggestAll(q, null);
+        return all == null ? null : all.get(0);
+    }
+
+    private JsonNode suggestAll(String q, String playId) throws Exception {
+        var req = get("/api/players/suggest").param("q", q);
+        if (playId != null) req = req.param("playId", playId);
+        var res = mvc.perform(req).andReturn().getResponse();
         return res.getStatus() == 204 ? null : json.readTree(res.getContentAsString(java.nio.charset.StandardCharsets.UTF_8));
+    }
+
+    private static List<String> names(JsonNode options) {
+        List<String> out = new java.util.ArrayList<>();
+        options.forEach(o -> out.add(o.get("name").asText()));
+        return out;
+    }
+
+    @Test
+    void lineupPlayersComeFirstOnAnEqualMatch() throws Exception {
+        // "Navas": Keylor (more famous, not in a puzzle that day) vs Jesús (Spain 2010 sub, puzzle #4)
+        assertThat(names(suggestAll("navas", null)).get(0)).as("day 1 (Liverpool 2005): fame decides").isEqualTo("Keylor Navas");
+        String day1Play = newPlay();
+        clock.set(SPAIN_DAY);
+        JsonNode spain = suggestAll("navas", null);
+        assertThat(names(spain)).as("Spain 2010 day: the line-up's Navas first").startsWith("Jesús Navas")
+                .contains("Keylor Navas");
+        assertThat(names(suggestAll("navas", day1Play)).get(0)).as("playId picks the line-up").isEqualTo("Keylor Navas");
+        // a weak typo match from the line-up doesn't beat a real name match
+        assertThat(names(suggestAll("messi", null)).get(0)).isEqualTo("Lionel Messi");
+    }
+
+    @Test
+    void upToThreeOptions() throws Exception {
+        JsonNode john = suggestAll("John", null);
+        assertThat(john.size()).isEqualTo(3);
+        assertThat(names(john)).doesNotHaveDuplicates();
+        JsonNode mikel = suggestAll("john obi mikel", null);
+        assertThat(mikel.get(0).get("name").asText()).isEqualTo("John Obi Mikel");
+        assertThat(mikel.get(0).get("exact").asBoolean()).isTrue();
+        for (int i = 1; i < mikel.size(); i++) assertThat(mikel.get(i).get("exact").asBoolean()).isFalse();
     }
 
     @Test

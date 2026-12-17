@@ -6,6 +6,7 @@ import { KickoffComponent } from './components/kickoff.component';
 import { PitchComponent } from './components/pitch.component';
 import { RevealScreenComponent } from './components/reveal-screen.component';
 import { SubsStripComponent } from './components/subs-strip.component';
+import { PlayerOption } from './api/models';
 import { GUESSES, GUESS_MS, GameStore } from './state/game-store';
 import { competitionLong, formatMatchDate, scoreline } from './state/view';
 
@@ -50,21 +51,21 @@ export class App {
     void this.store.init();
   }
 
-  /** Enter / Submit: exact full name -> guessed; otherwise a "Did you mean" appears (no guess used). */
+  /** Enter / Submit: exact full name -> guessed; otherwise up to 3 "Did you mean" options appear (no guess used). */
   protected async guess(text: string): Promise<void> {
     const result = await this.store.submitText(text);
     if (result) {
       this.draft.set('');
       this.guessInput()?.focus();
-    } else if (this.store.suggestion()) {
+    } else if (this.store.suggestions().length) {
       this.guessInput()?.focusSuggestion();
     } else {
       this.guessInput()?.select(); // not found: keep the text so they can fix it
     }
   }
 
-  protected async pickSuggestion(): Promise<void> {
-    const result = await this.store.pickSuggestion();
+  protected async pickSuggestion(option: PlayerOption): Promise<void> {
+    const result = await this.store.pickSuggestion(option);
     if (result) this.draft.set('');
     this.guessInput()?.focus();
   }

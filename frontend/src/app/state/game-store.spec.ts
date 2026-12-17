@@ -23,6 +23,8 @@ function result(over: Partial<GuessResult>): GuessResult {
 
 const TRAORE: PlayerOption = { id: 4, name: 'Djimi Traoré', exact: true };
 const JOHN_TERRY: PlayerOption = { id: 50, name: 'John Terry', exact: false };
+const JOHN_ARNE_RIISE: PlayerOption = { id: 51, name: 'John Arne Riise', exact: false };
+const JOHN_STONES: PlayerOption = { id: 52, name: 'John Stones', exact: false };
 
 describe('GameStore', () => {
   let api: Record<'today' | 'todayStatus' | 'createPlay' | 'guess' | 'guessPlayer' | 'suggest' | 'reveal', ReturnType<typeof vi.fn>>;
@@ -117,7 +119,7 @@ describe('GameStore', () => {
     api.createPlay.mockResolvedValue(t(play()));
     await store.init();
     await store.start();
-    api.suggest.mockResolvedValue(TRAORE);
+    api.suggest.mockResolvedValue([TRAORE]);
     api.guessPlayer.mockRejectedValue(new HttpErrorResponse({ status: 429 }));
     expect(await store.submitText('Djimi Traoré')).toBeNull();
     expect(store.feedback()?.text).toContain('Too many requests');
@@ -126,7 +128,7 @@ describe('GameStore', () => {
 
   it('an exact full name is guessed straight away', async () => {
     await startFresh();
-    api.suggest.mockResolvedValue(TRAORE);
+    api.suggest.mockResolvedValue([TRAORE]);
     api.guessPlayer.mockResolvedValue(t(result({
       result: 'hit', guessIndex: 1, slot: 4, name: 'Djimi Traoré', shortName: 'Traoré', sub: false,
       tier: 'Proper Fan', points: 60, totalScore: 60,
@@ -135,36 +137,38 @@ describe('GameStore', () => {
     expect(api.guessPlayer).toHaveBeenCalledWith('p1', 4);
     expect(store.starters().find((s) => s.slot === 4)).toMatchObject({ state: 'hit', label: 'Traoré', points: 60 });
     expect(store.poppedSlot()).toBe(4);
-    expect(store.suggestion()).toBeNull();
+    expect(store.suggestions()).toEqual([]);
   });
 
-  it('a non-exact name offers "Did you mean" and uses no guess until tapped', async () => {
+  it('a non-exact name offers up to 3 "Did you mean" options (line-up first via this play); no guess until one is tapped', async () => {
     await startFresh();
-    api.suggest.mockResolvedValue(JOHN_TERRY);
+    api.suggest.mockResolvedValue([JOHN_TERRY, JOHN_ARNE_RIISE, JOHN_STONES]);
     expect(await store.submitText('John')).toBeNull();
-    expect(store.suggestion()).toEqual(JOHN_TERRY);
+    expect(api.suggest).toHaveBeenCalledWith('John', 'p1');
+    expect(store.suggestions()).toEqual([JOHN_TERRY, JOHN_ARNE_RIISE, JOHN_STONES]);
     expect(api.guessPlayer).not.toHaveBeenCalled();
     expect(store.picks()).toHaveLength(0);
 
-    api.guessPlayer.mockResolvedValue(t(result({ result: 'miss', guessIndex: 1 })));
-    expect(await store.pickSuggestion()).toBe('miss');
-    expect(api.guessPlayer).toHaveBeenCalledWith('p1', 50);
-    expect(store.picks()[0]).toMatchObject({ text: 'John Terry', result: 'miss' });
-    expect(store.suggestion()).toBeNull();
+    api.guessPlayer.mockResolvedValue(t(result({ result: 'hit', guessIndex: 1, slot: 9, name: 'John Arne Riise',
+      shortName: 'Riise', sub: false, tier: 'Proper Fan', points: 60, totalScore: 60 })));
+    expect(await store.pickSuggestion(JOHN_ARNE_RIISE)).toBe('hit');
+    expect(api.guessPlayer).toHaveBeenCalledWith('p1', 51);
+    expect(store.picks()[0]).toMatchObject({ text: 'John Arne Riise', result: 'hit' });
+    expect(store.suggestions()).toEqual([]);
   });
 
   it('editing the text clears an old suggestion', async () => {
     await startFresh();
-    api.suggest.mockResolvedValue(JOHN_TERRY);
+    api.suggest.mockResolvedValue([JOHN_TERRY]);
     await store.submitText('John');
     store.clearSuggestion();
-    expect(store.suggestion()).toBeNull();
-    expect(await store.pickSuggestion()).toBeNull();
+    expect(store.suggestions()).toEqual([]);
+    expect(await store.pickSuggestion(JOHN_TERRY)).toBeNull();
   });
 
   it('unknown names and too-short input use no guess', async () => {
     await startFresh();
-    api.suggest.mockResolvedValue(null);
+    api.suggest.mockResolvedValue([]);
     expect(await store.submitText('Zzyzx')).toBeNull();
     expect(store.feedback()?.text).toMatch(/no player called/i);
     expect(await store.submitText('j')).toBeNull();

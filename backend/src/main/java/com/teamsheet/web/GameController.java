@@ -69,9 +69,14 @@ public class GameController {
         return plays.reveal(id);
     }
 
-    /** One "Did you mean" suggestion (200), or 204 when nothing matches / fewer than 2 characters. */
+    /**
+     * Up to 3 "Did you mean" options (200), line-up players first on equal matches; 204 when nothing matches or
+     * fewer than 2 characters. playId (optional) = whose line-up to favour (default: today's).
+     */
     @GetMapping("/players/suggest")
-    public ResponseEntity<PlayerOption> suggest(@RequestParam(defaultValue = "") String q) {
-        return search.suggest(q).map(ResponseEntity::ok).orElseGet(() -> ResponseEntity.noContent().build());
+    public ResponseEntity<java.util.List<PlayerOption>> suggest(@RequestParam(defaultValue = "") String q,
+                                                                @RequestParam(required = false) UUID playId) {
+        var options = search.suggest(q, playId);
+        return options.isEmpty() ? ResponseEntity.noContent().build() : ResponseEntity.ok(options);
     }
 }

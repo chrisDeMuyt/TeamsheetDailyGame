@@ -64,11 +64,11 @@
         [totalMs]="GUESS_MS"
         [busy]="store.submitting() || store.picks().length >= GUESSES"
         [feedback]="store.feedback()"
-        [suggestion]="store.suggestion()"
+        [suggestions]="store.suggestions()"
         [(text)]="draft"
         (edited)="store.clearSuggestion()"
         (submitted)="guess($event)"
-        (suggestionPicked)="pickSuggestion()" />
+        (suggestionPicked)="pickSuggestion($event)" />
     }
 
     @case ('revealed') {

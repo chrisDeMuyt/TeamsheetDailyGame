@@ -19,7 +19,11 @@ describe('App', () => {
                 deadline: new Date(now + 60_000).toISOString(), guesses: [] },
         serverNow: now,
       }),
-      suggest: vi.fn().mockResolvedValue({ id: 50, name: 'John Terry', exact: false }),
+      suggest: vi.fn().mockResolvedValue([
+        { id: 50, name: 'John Terry', exact: false },
+        { id: 51, name: 'John Arne Riise', exact: false },
+        { id: 52, name: 'John Stones', exact: false },
+      ]),
     };
     await TestBed.configureTestingModule({ imports: [App], providers: [{ provide: ApiService, useValue: api }] })
       .compileComponents();
@@ -65,7 +69,7 @@ describe('App', () => {
     expect(el.querySelector(`label[for="${input.id}"]`)).toBeTruthy();
   });
 
-  it('a non-exact name shows one "Did you mean" button', async () => {
+  it('a non-exact name shows up to three "Did you mean" buttons', async () => {
     const fixture = TestBed.createComponent(App);
     const el = fixture.nativeElement as HTMLElement;
     await stable(fixture, () => expect(el.querySelector('app-intro button')).toBeTruthy());
@@ -79,9 +83,9 @@ describe('App', () => {
     input.form!.requestSubmit();
     await stable(fixture, () => expect(el.querySelector('.suggest-btn')).toBeTruthy());
 
-    expect(el.querySelectorAll('.suggest-btn')).toHaveLength(1);
+    const buttons = [...el.querySelectorAll('.suggest-btn')].map((b) => b.textContent?.trim());
+    expect(buttons).toEqual(['John Terry?', 'John Arne Riise?', 'John Stones?']);
     expect(el.querySelector('.suggest')?.textContent).toContain('Did you mean');
-    expect(el.querySelector('.suggest-btn')?.textContent?.trim()).toBe('John Terry?');
-    expect(api.suggest).toHaveBeenCalledWith('John');
+    expect(api.suggest).toHaveBeenCalledWith('John', 'p1');
   });
 });
