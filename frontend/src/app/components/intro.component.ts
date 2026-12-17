@@ -128,7 +128,7 @@ import { ChangeDetectionStrategy, Component, ElementRef, afterNextRender, input,
       display: flex;
       flex-direction: column;
       align-items: stretch;
-      gap: 10px;
+      gap: 20px;               /* clear space between How to play and Start, but kept together at the bottom */
     }
     .streak { text-align: center; }
     .start { width: 100%; min-height: 56px; font-size: 19px; }
