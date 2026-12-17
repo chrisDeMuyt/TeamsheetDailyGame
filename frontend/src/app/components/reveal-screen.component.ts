@@ -12,9 +12,11 @@ import { SubsStripComponent } from './subs-strip.component';
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <h2 class="sr-only">Full lineup with pick percentages</h2>
-    <div class="board">
+    <div class="board" [class.no-subs]="!subs().length">
       <app-pitch [spots]="starters()" label="Starting eleven, revealed" />
-      <app-subs-strip [spots]="subs()" [showBonus]="false" />
+      @if (subs().length) {
+        <app-subs-strip [spots]="subs()" [showBonus]="false" />
+      }
     </div>
 
     <h2 class="sr-only">Your picks</h2>
@@ -45,6 +47,7 @@ import { SubsStripComponent } from './subs-strip.component';
       gap: 12px;
     }
     /* Full names need the whole width on small phones: subs move under the pitch. */
+    .board.no-subs { grid-template-columns: minmax(0, 1fr); }
     @media (max-width: 419px) {
       .board { grid-template-columns: minmax(0, 1fr); }
     }

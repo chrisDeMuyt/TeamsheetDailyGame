@@ -61,6 +61,8 @@ h1 {
   gap: 12px;
 }
 
+.board.no-subs { grid-template-columns: minmax(0, 1fr); }   /* all-time XI: no subs strip */
+
 .input { margin-top: auto; padding-top: 6px; }
 
 .state {

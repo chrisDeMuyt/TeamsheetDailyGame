@@ -1,8 +1,15 @@
-import { PUZZLE, reveal } from '../testing/fixtures';
+import { ALL_TIME, PUZZLE, reveal } from '../testing/fixtures';
 import { Pick } from '../api/models';
-import { TIER_EMOJI, buildShareText, columnFor, competitionShort, pickLabel, scoreline, formatClock, formatMatchDate, formatPct, playSpots } from './view';
+import { TIER_EMOJI, buildShareText, headline, matchLine, columnFor, competitionShort, pickLabel, scoreline, formatClock, formatMatchDate, formatPct, playSpots } from './view';
 
 describe('view helpers', () => {
+  it('match line and headline: a match shows date and scoreline, an all-time XI its basis', () => {
+    expect(matchLine(PUZZLE)).toBe('Champions League Final · 25 May 2005');
+    expect(headline(PUZZLE)).toEqual({ main: 'Liverpool 3–3 AC Milan', note: 'aet, 3–2 pens' });
+    expect(matchLine(ALL_TIME)).toBe('All-time XI');
+    expect(headline(ALL_TIME)).toEqual({ main: 'Most Premier League appearances', note: '' });
+  });
+
   it('formats pick %, clock and dates like the mockup', () => {
     expect(formatPct(58)).toBe('58%');
     expect(formatPct(3.1)).toBe('3.1%');
@@ -66,6 +73,7 @@ describe('view helpers', () => {
       '3-5-2': [[50, 5], [75, 22], [50, 20], [25, 22], [88, 48], [68, 52], [50, 44], [32, 52], [12, 48], [62, 82], [38, 82]],
       '3-4-3': [[50, 5], [75, 22], [50, 20], [25, 22], [88, 48], [60, 45], [40, 45], [12, 48], [80, 74], [50, 85], [20, 74]],
       '3-2-4-1': [[50, 5], [75, 22], [50, 20], [25, 22], [62, 40], [38, 40], [85, 66], [62, 64], [38, 64], [15, 66], [50, 85]],
+      '3-4-3 (diamond)': [[50, 5], [75, 22], [50, 20], [25, 22], [50, 38], [75, 52], [25, 52], [50, 64], [82, 78], [50, 86], [18, 78]],
     };
     for (const [name, xy] of Object.entries(formations)) {
       const r = reveal([], 0);

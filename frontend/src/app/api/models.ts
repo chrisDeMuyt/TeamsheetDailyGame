@@ -10,14 +10,24 @@ export interface Slot {
   y: number | null;
 }
 
-export interface Puzzle {
-  number: number;
+/** "match" = a real game; "all_time" = a club's/country's all-time XI (no opponent, result, date or subs). */
+export type PuzzleKind = 'match' | 'all_time';
+
+/** What the card, title and kick-off screen need (shared by Puzzle and Reveal). */
+export interface MatchInfo {
+  kind?: PuzzleKind;
   team: string;
-  opponent: string;
-  /** From the team's side, e.g. "1-1 aet, won 4-3 on penalties", "lost 0-2". */
-  result: string;
+  opponent: string | null;
+  /** From the team's side, e.g. "1-1 aet, won 4-3 on penalties", "lost 0-2". Null for an all-time XI. */
+  result: string | null;
   competition: string;
-  date: string; // ISO date
+  date: string | null; // ISO date; null for an all-time XI
+  /** All-time XI only: e.g. "Most Premier League appearances". */
+  basis?: string | null;
+}
+
+export interface Puzzle extends MatchInfo {
+  number: number;
   formation: string;
   slots: Slot[];
 }
@@ -94,13 +104,8 @@ export interface PoolEntry {
   picked: boolean;
 }
 
-export interface Reveal {
+export interface Reveal extends MatchInfo {
   puzzleNumber: number;
-  team: string;
-  opponent: string;
-  result: string;
-  competition: string;
-  date: string;
   formation: string;
   pctSource: 'seed' | 'live';
   pool: PoolEntry[];

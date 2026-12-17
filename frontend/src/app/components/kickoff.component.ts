@@ -1,6 +1,6 @@
 import { ChangeDetectionStrategy, Component, computed, input } from '@angular/core';
 import { Puzzle } from '../api/models';
-import { competitionLong, formatMatchDate, scoreline } from '../state/view';
+import { competitionLong, formatMatchDate, headline, isAllTime } from '../state/view';
 
 /**
  * The 5s transition after Start: the team, then the match and date, then the scoreline, each fading in.
@@ -12,7 +12,7 @@ import { competitionLong, formatMatchDate, scoreline } from '../state/view';
   template: `
     <section class="kickoff" role="status" aria-live="polite" [style.--total]="durationMs() + 'ms'">
       <p class="step team">{{ puzzle().team }}</p>
-      <p class="step match">{{ match() }} · <span class="nowrap">{{ date() }}</span></p>
+      <p class="step match">{{ match() }}@if (date()) { · <span class="nowrap">{{ date() }}</span>}</p>
       <p class="step score">
         {{ score().main }}@if (score().note) {<span class="note"> ({{ score().note }})</span>}
       </p>
@@ -73,12 +73,10 @@ export class KickoffComponent {
   readonly durationMs = input(5000);
 
   protected readonly match = computed(() => competitionLong(this.puzzle().competition));
-  protected readonly date = computed(() => formatMatchDate(this.puzzle().date));
-  /** "Liverpool 3–3 AC Milan" + note "aet, 3–2 pens" (shown smaller). */
-  protected readonly score = computed(() => {
+  protected readonly date = computed(() => {
     const p = this.puzzle();
-    const s = scoreline(p.team, p.opponent, p.result);
-    const i = s.indexOf(' (');
-    return i < 0 ? { main: s, note: '' } : { main: s.slice(0, i), note: s.slice(i + 2, -1) };
+    return isAllTime(p) || !p.date ? '' : formatMatchDate(p.date);
   });
+  /** "Liverpool 3–3 AC Milan" + note "aet, 3–2 pens" (shown smaller), or an all-time XI's basis. */
+  protected readonly score = computed(() => headline(this.puzzle()));
 }

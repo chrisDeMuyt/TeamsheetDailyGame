@@ -185,7 +185,11 @@ public final class SeedSqlGenerator {
                     "LWB", xy(12, 48), "RW", xy(80, 74), "ST", xy(50, 85), "LW", xy(20, 74))),
             Map.entry("3-2-4-1", Map.of(
                     "GK", xy(50, 5), "CB", xy(75, 22, 50, 20, 25, 22), "DM", xy(62, 40, 38, 40),
-                    "RW", xy(85, 66), "AM", xy(62, 64, 38, 64), "LW", xy(15, 66), "ST", xy(50, 85)))
+                    "RW", xy(85, 66), "AM", xy(62, 64, 38, 64), "LW", xy(15, 66), "ST", xy(50, 85))),
+            // Barcelona 2017's back three with a midfield diamond and wide forwards
+            Map.entry("3-4-3 (diamond)", Map.of(
+                    "GK", xy(50, 5), "CB", xy(75, 22, 50, 20, 25, 22), "DM", xy(50, 38), "RM", xy(75, 52),
+                    "LM", xy(25, 52), "CAM", xy(50, 64), "RW", xy(82, 78), "ST", xy(50, 86), "LW", xy(18, 78)))
     );
 
     static final Set<String> SUB_POSITIONS = Set.of("GK", "DF", "MF", "FW");
@@ -201,7 +205,16 @@ public final class SeedSqlGenerator {
         String formation = m.path("formation").asText();
         Map<String, int[][]> template = FORMATIONS.get(formation);
         if (template == null) problems.add(id + ": no template for formation '" + formation + "'");
-        if (m.path("date").asText("").compareTo("2000-01-01") < 0) problems.add(id + ": date before 2000 or missing");
+        boolean allTime = isAllTime(m);
+        if (allTime) {
+            if (m.path("basis").asText("").isBlank()) problems.add(id + ": all-time XI needs a 'basis'");
+            for (String f : List.of("date", "opponent", "result"))
+                if (m.has(f)) problems.add(id + ": all-time XI has no '" + f + "'");
+            for (JsonNode p : m.path("squad"))
+                if (!p.path("role").asText().equals("starter")) problems.add(id + ": all-time XI has starters only");
+        } else if (m.path("date").asText("").compareTo("2000-01-01") < 0) {
+            problems.add(id + ": date before 2000 or missing");
+        }
 
         Map<String, JsonNode> byName = new LinkedHashMap<>();
         Map<String, Integer> posCount = new HashMap<>();
@@ -373,7 +386,9 @@ public final class SeedSqlGenerator {
         if (requireSourced)
             for (JsonNode m : pending) {
                 String id = m.get("id").asText();
-                if (m.path("sources").size() < 2) problems.add(id + ": needs 2+ independent sources before it ships");
+                // A match line-up needs 2 independent sources; an all-time XI is derived from one appearance list
+                if (m.path("sources").size() < (isAllTime(m) ? 1 : 2))
+                    problems.add(id + (isAllTime(m) ? ": needs its appearance-list source" : ": needs 2+ independent sources before it ships"));
                 if (m.path("verification").path("xi").asText().equals("unverified")
                         || m.path("verification").path("subs_used").asText().equals("unverified"))
                     problems.add(id + ": verification still 'unverified'");
@@ -486,9 +501,21 @@ public final class SeedSqlGenerator {
 
     // ---------------------------------------------------------------- rendering (format must stay stable)
 
+    /** An all-time XI (kind "all_time"): no date/opponent/result/subs, a "basis" line instead. */
+    static boolean isAllTime(JsonNode m) {
+        return m.path("kind").asText("match").equals("all_time");
+    }
+
     static String renderMatch(JsonNode m) {
         List<String> sources = new ArrayList<>();
         m.get("sources").forEach(s -> sources.add(q(s.asText())));
+        String sourceArray = sources.isEmpty() ? "ARRAY[]::text[]" : "ARRAY[" + String.join(", ", sources) + "]";
+        if (isAllTime(m))
+            return "INSERT INTO match (id, kind, basis, competition, team, formation, xi_status, subs_status, sources) VALUES ("
+                    + String.join(", ", q(m.get("id").asText()), "'all_time'", q(m.get("basis").asText()),
+                    q(m.get("competition").asText()), q(m.get("team").asText()), q(m.get("formation").asText()),
+                    q(m.get("verification").get("xi").asText()), q(m.get("verification").get("xi").asText()), sourceArray)
+                    + ");\n";
         return "INSERT INTO match (id, match_date, competition, team, opponent, result, formation, xi_status, subs_status, sources) VALUES ("
                 + String.join(", ", q(m.get("id").asText()), q(m.get("date").asText()) + "::date",
                 q(m.get("competition").asText()), q(m.get("team").asText()), q(m.get("opponent").asText()),

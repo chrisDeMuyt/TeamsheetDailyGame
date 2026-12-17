@@ -197,8 +197,8 @@ public class PlayService {
                     r.pct(), picked.contains(mp.getPlayerId())));
         }
 
-        return new RevealView(puzzle.getNumber(), match.getTeam(), match.getOpponent(), match.getResult(),
-                match.getCompetition(), match.getMatchDate(), match.getFormation(), source,
+        return new RevealView(puzzle.getNumber(), match.getKind(), match.getTeam(), match.getOpponent(), match.getResult(),
+                match.getCompetition(), match.getMatchDate(), match.getBasis(), match.getFormation(), source,
                 entries, pickViews(mine, pool), play.getTotalScore(),
                 stats(plays.findByAnonIdAndFinishedAtIsNotNullOrderByPuzzleNumber(play.getAnonId())));
     }

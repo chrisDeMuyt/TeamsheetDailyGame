@@ -54,11 +54,12 @@ class PromotionIntegrationTest {
                       SELECT 1 FROM match_player r WHERE r.match_id = s.match_id AND r.player_id = s.replaced_id)""",
                     Integer.class)).isZero();
 
-            // players shared across eras are one row: Xabi Alonso (V2) is reused, Kahn (new) appears twice
+            // players shared across eras are one row: Xabi Alonso (V2) is reused; Kahn appears in two draft line-ups
+            // plus the Bayern all-time XI
             assertThat(jdbc.queryForObject("SELECT count(*) FROM player WHERE display_name = 'Xabi Alonso'", Integer.class)).isOne();
             assertThat(jdbc.queryForObject("""
                     SELECT count(*) FROM match_player mp JOIN player p ON p.id = mp.player_id
-                    WHERE p.display_name = 'Oliver Kahn'""", Integer.class)).isEqualTo(2);
+                    WHERE p.display_name = 'Oliver Kahn'""", Integer.class)).isEqualTo(3);
 
             // every player in a lineup has a seed rarity (extras reused by a draft got one via UPDATE)
             assertThat(jdbc.queryForObject("""

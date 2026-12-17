@@ -3,7 +3,7 @@ import { vi } from 'vitest';
 import { ApiService } from './api/api.service';
 import { App } from './app';
 import { GameStore } from './state/game-store';
-import { PUZZLE } from './testing/fixtures';
+import { ALL_TIME, PUZZLE } from './testing/fixtures';
 
 describe('App', () => {
   let api: Record<'todayStatus' | 'today' | 'createPlay' | 'suggest', ReturnType<typeof vi.fn>>;
@@ -90,6 +90,20 @@ describe('App', () => {
     expect(el.textContent).toContain('Guess 1 of 3');
     const input = el.querySelector<HTMLInputElement>('#guess-text')!;
     expect(el.querySelector(`label[for="${input.id}"]`)).toBeTruthy();
+  });
+
+  it('an all-time XI shows its basis instead of a scoreline, and no subs strip', async () => {
+    api.today.mockResolvedValue({ body: ALL_TIME, serverNow: Date.now() });
+    const fixture = TestBed.createComponent(App);
+    const el = fixture.nativeElement as HTMLElement;
+    await stable(fixture, () => expect(el.querySelector('app-intro button.start')).toBeTruthy());
+    el.querySelector<HTMLButtonElement>('app-intro button.start')!.click();
+    await stable(fixture, () => expect(el.querySelector('app-pitch')).toBeTruthy());
+    expect(el.querySelector('.subtitle')?.textContent?.trim()).toBe('All-time XI');
+    expect(el.querySelector('.team')?.textContent?.trim()).toBe('Most Premier League appearances');
+    expect(el.querySelector('.hint')?.textContent).toContain("Name a player from Liverpool's all-time XI");
+    expect(el.querySelector('app-subs-strip')).toBeNull();
+    expect(el.querySelectorAll('app-pitch app-spot')).toHaveLength(11);
   });
 
   it('a non-exact name shows up to three "Did you mean" buttons', async () => {

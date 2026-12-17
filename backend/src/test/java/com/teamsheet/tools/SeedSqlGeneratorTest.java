@@ -101,9 +101,15 @@ class SeedSqlGeneratorTest {
         assertThat(playerRows(sql)).as("puzzle players and extras are never re-inserted")
                 .doesNotContain("Park Ji-sung", "Jorginho", "Gianluigi Donnarumma", "Leonardo Bonucci");
         assertThat(sql).contains("('2021-euro-final-italy', " + ex.playerIds().get("Jorginho") + ", 'starter'");
-        // Bonucci already exists as an unrated "Did you mean" extra: same row, now given a seed rarity.
-        assertThat(ex.unrated()).contains("Leonardo Bonucci");
-        assertThat(sql).containsPattern("UPDATE player SET seed_rarity = [\\d.]+ WHERE id = " + ex.playerIds().get("Leonardo Bonucci") + ";");
+        // A draft player who exists only as an unrated "Did you mean" extra keeps his row and gets a seed rarity.
+        String extra = null;
+        for (JsonNode d : seed.get("matches"))
+            if (d.get("id").asText().equals("2021-euro-final-italy"))
+                for (JsonNode p : d.get("squad"))
+                    if (extra == null && ex.unrated().contains(p.get("name").asText())) extra = p.get("name").asText();
+        assertThat(extra).as("Italy 2021 still has an unrated extra to promote").isNotNull();
+        assertThat(playerRows(sql)).doesNotContain(extra);
+        assertThat(sql).containsPattern("UPDATE player SET seed_rarity = [\\d.]+ WHERE id = " + ex.playerIds().get(extra) + ";");
         if (!playerRows(sql).isEmpty())
             assertThat(sql).contains("(" + (ex.maxPlayerId() + 1) + ", '");                 // new ids continue
         assertThat(sql).contains(

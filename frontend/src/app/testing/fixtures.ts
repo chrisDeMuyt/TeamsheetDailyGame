@@ -27,6 +27,20 @@ export const PUZZLE: Puzzle = {
   ],
 };
 
+/** An all-time XI: no opponent, result, date or subs; a basis line instead. */
+export const ALL_TIME: Puzzle = {
+  number: 2,
+  kind: 'all_time',
+  team: 'Liverpool',
+  opponent: null,
+  result: null,
+  competition: 'All-time XI',
+  date: null,
+  basis: 'Most Premier League appearances',
+  formation: '4-4-1-1',
+  slots: PUZZLE.slots.filter((s) => s.role === 'starter'),
+};
+
 const NAMES = ['Dudek', 'Hyypiä', 'Carragher', 'Traoré', 'Finnan', 'Alonso', 'Gerrard', 'Riise', 'Luis García',
   'Kewell', 'Baroš', 'Šmicer', 'Hamann', 'Cissé'];
 

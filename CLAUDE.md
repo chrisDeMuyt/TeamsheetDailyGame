@@ -5,7 +5,10 @@ Rarer picks score more. Live at **https://teamsheet-daily.fly.dev** · repo `chr
 
 ## Current state (2026-11-13)
 
-- Friends beta running (≈10 devices). Puzzles #1–57 scheduled, one per day, **2026-11-11 → 2027-01-06** (add more before then).
+- Friends beta running (≈10 devices). Puzzles #1–98 scheduled, one per day, **2026-11-11 → 2027-02-16** (add more before then).
+- 2026-12-17 (V9–V11): **all-time XIs** (new puzzle kind) + 16 more matches. V9 = schema (match.kind/basis), V10 = 16 matches
+  (CL finals, WC 2018/2022, Euros, FA Cup 2023, 6-1 derby, Barça 6-1 PSG, CWC 2025) + 25 all-time XIs, V11 = reschedule
+  from #41 so no two all-time XIs are back to back (they alternate with matches from #41 to #98).
 - 2026-11-17 (V7 + V8): World Cup 2026 batch of 10. V7 added them as #48–57; V8 rescheduled from #14 to mix two in
   earlier: #14 Argentina (final), #25 Norway (R16 v Brazil); #50–57 = Spain (final), England (SF), Germany (R32),
   France (QF), Brazil (R16), Portugal (R16), Netherlands (R32), Belgium (R16).
@@ -15,7 +18,7 @@ Rarer picks score more. Live at **https://teamsheet-daily.fly.dev** · repo `chr
 - 6 medium-confidence drafts left in `teamsheet-drafts.json` (open questions in each match's `flags`); 4 of them
   (Alavés, South Korea, Saudi Arabia, Morocco) are the obscure kind — probably shelve rather than promote.
 - ~5,000 extra players (Wikidata) back the "Did you mean" suggestions.
-- Tests: backend 71 (JUnit + Testcontainers), frontend 34 (Vitest). Both must pass before a deploy.
+- Tests: backend 72 (JUnit + Testcontainers), frontend 37 (Vitest). Both must pass before a deploy.
 
 ## Statistics / analytics (how to check how the game is doing)
 
@@ -51,6 +54,7 @@ bash deploy/beta-stats.sh          # from the repo root; in a Claude Code chat: 
 | Reveal | Full pool with pick % (short names), your picks highlighted, scoreline in header |
 | Share | Native share sheet on phones (Web Share API: iOS + Android), clipboard on desktop. Text = header, symmetric emoji mini-pitch with picks 🟡, subs row, tier emojis (🥅 📣 🪭 💎 🐐, ❌ miss, ⏱️ timeout), streak, link. Link card image `frontend/public/og-image.png` |
 | Accounts | None; `anonId` in localStorage, one play per device per day |
+| All-time XIs | `kind: all_time` puzzles: a team's most-used players by broad position (1 GK, 4 DF, 3 MF, 3 FW in a 4-3-3), counting career totals (all competitions; league-only for Man City, Barcelona, Bayern; caps for countries) of **players with the team after 2000**; ties → later career end. Source: the team's Wikipedia players list (1 source is enough for an XI). Card shows team + `basis` line instead of scoreline; no subs. 15 clubs + 10 national teams |
 | Abuse limits | Per IP (`Fly-Client-IP`), in memory (`RateLimitFilter`/`RateLimiter`, `teamsheet.rate-limit.*`): 300 API calls/min, 30 guesses/min, 60 suggests/min, **20 new plays per IP per puzzle** (anonIds are client-made; resuming doesn't count). Over = 429 + Retry-After; UI says "wait a minute" |
 
 ## Repo layout
@@ -82,8 +86,8 @@ schema.sql             original schema (= V1)
 docker compose up -d                                   # Postgres 16 on localhost:5433
 cd backend && ./mvnw spring-boot:run                   # API on :8080, Flyway applies all migrations
 cd frontend && npm start                               # ng serve on :4200, proxies /api -> :8080
-cd backend && ./mvnw test                              # 71 tests, needs Docker
-cd frontend && npx ng test --watch=false               # 34 tests
+cd backend && ./mvnw test                              # 72 tests, needs Docker
+cd frontend && npx ng test --watch=false               # 37 tests
 ```
 Production-like local check: `docker build -t teamsheet:local .` then
 `docker run -p 8081:8080 -e DATABASE_URL='postgres://teamsheet:dev@host.docker.internal:5433/teamsheet?sslmode=disable' teamsheet:local`.
@@ -109,7 +113,8 @@ Production-like local check: `docker build -t teamsheet:local .` then
 (normalized: lower, accents stripped, punctuation removed; used for suggestions) · `match` (team = side being guessed,
 opponent, result from the team's side, formation, verification, sources) · `match_player` (role starter/sub_used,
 slot_pos, pitch x/y for starters, minute_on/off, replaced_id) · `puzzle` (number, date, match) · `play` / `guess` /
-`pick_stat` (runtime). Same person = one `player` row across all matches.
+`pick_stat` (runtime). Same person = one `player` row across all matches. `match.kind` = `match` | `all_time`
+(all-time XI: `basis` set; date/opponent/result NULL; starters only).
 
 ## Adding matches (the main content task)
 
@@ -135,6 +140,16 @@ Applied migrations can't change, so reschedules are new migrations in the V6 pat
 from today forward; deleting today's puzzle discards today's plays (OK'd by the user for the Greece switch).
 Unscheduled matches go to `teamsheet-shelved.json`; to bring one back, move it into the seed and run the generator
 (it adds just a puzzle row for matches already in the DB).
+
+### All-time XI JSON (kind "all_time")
+
+`{"id": "alltime-liverpool", "kind": "all_time", "competition": "All-time XI", "team": "Liverpool", "basis": "Most appearances
+(all competitions) · players since 2000", "formation": "4-3-3", "verification": {"xi": "single_source"}, "sources": [...],
+"squad": [{"name", "pos": GK/RB/CB/CB/LB/CM/DM/CM/RW/ST/LW, "role": "starter", "apps": 737, "years": "1996–2013"}...]}`.
+No date/opponent/result/subs (validator enforces). Built from the Wikipedia list with a script: parse rows (name, broad position,
+years, total), keep players whose spell ends ≥2000, take top 1/4/3/3, arrange right→left by usual role. Watch for duplicates
+under fuller names (Juanfran Torres, José María Giménez, Manuel Sanchís Hontiyuelo, João Vieira Pinto): check
+`data/wikidata-footballers.json` alts and existing DB names before creating a player.
 
 ### Match JSON
 

@@ -46,13 +46,15 @@
       @if (store.puzzle(); as p) {
         <section class="match" aria-label="Today's match">
           <h2 class="team">{{ score().main }}@if (score().note) {<span class="score-note"> ({{ score().note }})</span>}</h2>
-          <p class="hint">Name a starter or a sub who came on for {{ p.team }}</p>
+          <p class="hint">{{ allTime() ? 'Name a player from ' + p.team + '\'s all-time XI' : 'Name a starter or a sub who came on for ' + p.team }}</p>
         </section>
       }
 
-      <div class="board">
+      <div class="board" [class.no-subs]="!store.subs().length">
         <app-pitch [spots]="store.starters()" [poppedSlot]="store.poppedSlot()" />
-        <app-subs-strip [spots]="store.subs()" [poppedSlot]="store.poppedSlot()" />
+        @if (store.subs().length) {
+          <app-subs-strip [spots]="store.subs()" [poppedSlot]="store.poppedSlot()" />
+        }
       </div>
 
       <app-guess-history [picks]="store.picks()" />

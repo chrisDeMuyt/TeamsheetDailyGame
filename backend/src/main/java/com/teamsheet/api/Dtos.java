@@ -17,8 +17,9 @@ public final class Dtos {
     public record SlotView(int slot, String pos, String role, Integer x, Integer y) {}
 
     /** opponent + result (from team's side, e.g. "1-1 aet, won 4-3 on penalties") never name a player. */
-    public record PuzzleView(int number, String team, String opponent, String result, String competition,
-                             LocalDate date, String formation, List<SlotView> slots) {}
+    /** kind "match" or "all_time"; for an all-time XI opponent/result/date are null and basis is set. */
+    public record PuzzleView(int number, String kind, String team, String opponent, String result, String competition,
+                             LocalDate date, String basis, String formation, List<SlotView> slots) {}
 
     public record CreatePlayRequest(@NotNull UUID anonId) {}
 
@@ -69,8 +70,8 @@ public final class Dtos {
     public record PickView(int guessIndex, String text, String result, Integer slot, String name, String shortName,
                            Boolean sub, String tier, int points) {}
 
-    public record RevealView(int puzzleNumber, String team, String opponent, String result, String competition,
-                             LocalDate date, String formation, String pctSource,
+    public record RevealView(int puzzleNumber, String kind, String team, String opponent, String result, String competition,
+                             LocalDate date, String basis, String formation, String pctSource,
                              List<PoolEntry> pool, List<PickView> picks, int totalScore, PlayerStats stats) {}
 
     /** This device's history: finished games, streaks of consecutive daily puzzles, best total. */

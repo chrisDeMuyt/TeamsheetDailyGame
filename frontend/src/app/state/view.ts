@@ -1,4 +1,4 @@
-import { Pick, PoolEntry, Reveal, Slot } from '../api/models';
+import { Pick, PoolEntry, Reveal, Slot, MatchInfo } from '../api/models';
 
 /** One circle on the pitch or the subs strip. */
 export interface Spot {
@@ -58,6 +58,25 @@ export function competitionLong(c: string): string {
 /** "UEFA Champions League Final" -> "CL Final" (header subtitle). */
 export function competitionShort(c: string): string {
   return competitionLong(c).replace('Champions League', 'CL').replace('World Cup', 'WC');
+}
+
+export function isAllTime(m: MatchInfo): boolean {
+  return m.kind === 'all_time';
+}
+
+/** Line under the title: "World Cup Final · 18 Dec 2022", or "All-time XI". */
+export function matchLine(m: MatchInfo): string {
+  return isAllTime(m) || !m.date
+    ? competitionLong(m.competition)
+    : `${competitionLong(m.competition)} · ${formatMatchDate(m.date)}`;
+}
+
+/** The card's headline: the scoreline split into main + note ("aet, 4–3 pens"), or an all-time XI's basis. */
+export function headline(m: MatchInfo): { main: string; note: string } {
+  if (isAllTime(m) || m.opponent == null || m.result == null) return { main: m.basis ?? m.team, note: '' };
+  const s = scoreline(m.team, m.opponent, m.result);
+  const i = s.indexOf(' (');
+  return i < 0 ? { main: s, note: '' } : { main: s.slice(0, i), note: s.slice(i + 2, -1) };
 }
 
 export function formatMatchDate(iso: string): string {

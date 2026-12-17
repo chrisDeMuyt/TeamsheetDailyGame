@@ -477,6 +477,28 @@ class GameApiIntegrationTest {
                 .get("stats").get("played").asInt()).isEqualTo(2);
     }
 
+    @Test
+    void allTimeXiServesNoDateOpponentOrSubsAndPlaysNormally() throws Exception {
+        clock.set(Instant.parse("2026-12-22T18:00:00Z"));                // #42 = Inter's all-time XI
+        JsonNode p = body(mvc.perform(get("/api/puzzle/today")), status().isOk());
+        assertThat(p.get("kind").asText()).isEqualTo("all_time");
+        assertThat(p.get("team").asText()).isEqualTo("Inter");
+        assertThat(p.get("basis").asText()).startsWith("Most appearances");
+        assertThat(p.get("opponent").isNull() && p.get("result").isNull() && p.get("date").isNull()).isTrue();
+        assertThat(p.get("slots")).hasSize(11);
+        for (JsonNode slot : p.get("slots")) assertThat(slot.get("role").asText()).isEqualTo("starter");
+
+        String play = newPlay();
+        JsonNode hit = guess(play, "Javier Zanetti");
+        assertThat(hit.get("result").asText()).isEqualTo("hit");
+        assertThat(hit.get("sub").asBoolean()).isFalse();
+        guess(play, "Nobody");
+        guess(play, "Nobody");
+        JsonNode reveal = body(mvc.perform(get("/api/plays/{id}/reveal", play)), status().isOk());
+        assertThat(reveal.get("kind").asText()).isEqualTo("all_time");
+        assertThat(reveal.get("pool")).hasSize(11);
+    }
+
     // ---------------------------------------------------------------- rate limits (per IP)
 
     @Test

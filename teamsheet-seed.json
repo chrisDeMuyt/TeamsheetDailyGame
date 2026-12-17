@@ -4825,6 +4825,111 @@
       ]
     },
     {
+      "id": "alltime-inter",
+      "kind": "all_time",
+      "competition": "All-time XI",
+      "team": "Inter",
+      "basis": "Most appearances (all competitions) · players since 2000",
+      "formation": "4-3-3",
+      "verification": {
+        "xi": "single_source"
+      },
+      "sources": [
+        "Wikipedia: https://en.wikipedia.org/wiki/List_of_Inter_Milan_players"
+      ],
+      "flags": [
+        "Selection: top GK, 4 defenders, 3 midfielders, 3 forwards by apps among players with the team after 2000 (career totals; ties broken by the later career end). Arranged right to left on the pitch by usual role.",
+        "Counts as of December 2026 from the Wikipedia list: Samir Handanović 455, Javier Zanetti 858, Iván Córdoba 455, Stefan de Vrij 296, Alessandro Bastoni 313, Nicolò Barella 355, Marcelo Brozović 335, Esteban Cambiasso 431, Álvaro Recoba 261, Lautaro Martínez 390, Ivan Perišić 254",
+        "Some broad positions (GK/DF/MF/FW) filled from the players' known roles where the list gives none"
+      ],
+      "squad": [
+        {
+          "name": "Samir Handanović",
+          "pos": "GK",
+          "role": "starter",
+          "apps": 455,
+          "years": "2012–2023",
+          "rarity": 15.0
+        },
+        {
+          "name": "Javier Zanetti",
+          "pos": "RB",
+          "role": "starter",
+          "apps": 858,
+          "years": "1995–2014"
+        },
+        {
+          "name": "Iván Córdoba",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 455,
+          "years": "2000–2012",
+          "rarity": 15.0
+        },
+        {
+          "name": "Stefan de Vrij",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 296,
+          "years": "2018–2026",
+          "rarity": 15.0
+        },
+        {
+          "name": "Alessandro Bastoni",
+          "pos": "LB",
+          "role": "starter",
+          "apps": 313,
+          "years": "2019–present",
+          "rarity": 15.0
+        },
+        {
+          "name": "Nicolò Barella",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 355,
+          "years": "2019–present",
+          "rarity": 15.0
+        },
+        {
+          "name": "Marcelo Brozović",
+          "pos": "DM",
+          "role": "starter",
+          "apps": 335,
+          "years": "2015–2023"
+        },
+        {
+          "name": "Esteban Cambiasso",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 431,
+          "years": "2004–2014"
+        },
+        {
+          "name": "Álvaro Recoba",
+          "pos": "RW",
+          "role": "starter",
+          "apps": 261,
+          "years": "1997–2008",
+          "rarity": 15.0
+        },
+        {
+          "name": "Lautaro Martínez",
+          "pos": "ST",
+          "role": "starter",
+          "apps": 390,
+          "years": "2018–present",
+          "short": "Lautaro"
+        },
+        {
+          "name": "Ivan Perišić",
+          "pos": "LW",
+          "role": "starter",
+          "apps": 254,
+          "years": "2015–2022"
+        }
+      ]
+    },
+    {
       "id": "2016-euro-final-france",
       "date": "2016-07-10",
       "competition": "UEFA Euro 2016 Final",
@@ -4936,6 +5041,460 @@
           "on": 110,
           "for": "Moussa Sissoko",
           "rarity": 4.0
+        }
+      ]
+    },
+    {
+      "id": "alltime-barcelona",
+      "kind": "all_time",
+      "competition": "All-time XI",
+      "team": "Barcelona",
+      "basis": "Most league appearances · players since 2000",
+      "formation": "4-3-3",
+      "verification": {
+        "xi": "single_source"
+      },
+      "sources": [
+        "Wikipedia: https://en.wikipedia.org/wiki/List_of_FC_Barcelona_players"
+      ],
+      "flags": [
+        "Selection: top GK, 4 defenders, 3 midfielders, 3 forwards by apps among players with the team after 2000 (career totals; ties broken by the later career end). Arranged right to left on the pitch by usual role.",
+        "Counts as of December 2026 from the Wikipedia list: Víctor Valdés 387, Sergi Barjuan 267, Carles Puyol 392, Gerard Piqué 397, Jordi Alba 313, Xavi 505, Sergio Busquets 481, Andrés Iniesta 442, Lionel Messi 520, Luis Suárez 191, Patrick Kluivert 182"
+      ],
+      "squad": [
+        {
+          "name": "Víctor Valdés",
+          "pos": "GK",
+          "role": "starter",
+          "apps": 387,
+          "years": "2002–2014"
+        },
+        {
+          "name": "Sergi Barjuan",
+          "pos": "RB",
+          "role": "starter",
+          "apps": 267,
+          "years": "1993–2002",
+          "rarity": 8.0
+        },
+        {
+          "name": "Carles Puyol",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 392,
+          "years": "1999–2014"
+        },
+        {
+          "name": "Gerard Piqué",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 397,
+          "years": "2008–2022"
+        },
+        {
+          "name": "Jordi Alba",
+          "pos": "LB",
+          "role": "starter",
+          "apps": 313,
+          "years": "2012–2023"
+        },
+        {
+          "name": "Xavi",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 505,
+          "years": "1998–2015"
+        },
+        {
+          "name": "Sergio Busquets",
+          "pos": "DM",
+          "role": "starter",
+          "apps": 481,
+          "years": "2008–2023"
+        },
+        {
+          "name": "Andrés Iniesta",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 442,
+          "years": "2002–2018"
+        },
+        {
+          "name": "Lionel Messi",
+          "pos": "RW",
+          "role": "starter",
+          "apps": 520,
+          "years": "2004–2021"
+        },
+        {
+          "name": "Luis Suárez",
+          "pos": "ST",
+          "role": "starter",
+          "apps": 191,
+          "years": "2014–2020"
+        },
+        {
+          "name": "Patrick Kluivert",
+          "pos": "LW",
+          "role": "starter",
+          "apps": 182,
+          "years": "1998–2004",
+          "rarity": 25.0
+        }
+      ]
+    },
+    {
+      "id": "2009-ucl-final-man-utd",
+      "date": "2009-05-27",
+      "competition": "UEFA Champions League Final",
+      "team": "Manchester United",
+      "opponent": "Barcelona",
+      "result": "lost 0-2",
+      "formation": "4-3-3",
+      "verification": {
+        "xi": "verified",
+        "subs_used": "verified"
+      },
+      "sources": [
+        "UEFA Full Time Report PDF: https://www.uefa.com/newsfiles/UCL/2009/302813_FR.pdf",
+        "Wikipedia line-up table: https://en.wikipedia.org/wiki/2009_UEFA_Champions_League_final"
+      ],
+      "flags": [
+        "XI, positions and every substitution cross-checked: Wikipedia line-up table + UEFA Full Time Report PDF",
+        "Repeated positions ordered right to left as in the Wikipedia table / official pitch diagram",
+        "Seed rarity for players new to puzzles derived from Wikipedia fame (sitelinks)"
+      ],
+      "squad": [
+        {
+          "name": "Edwin van der Sar",
+          "pos": "GK",
+          "role": "starter"
+        },
+        {
+          "name": "John O'Shea",
+          "pos": "RB",
+          "role": "starter",
+          "rarity": 15.0
+        },
+        {
+          "name": "Rio Ferdinand",
+          "pos": "CB",
+          "role": "starter"
+        },
+        {
+          "name": "Nemanja Vidić",
+          "pos": "CB",
+          "role": "starter"
+        },
+        {
+          "name": "Patrice Evra",
+          "pos": "LB",
+          "role": "starter"
+        },
+        {
+          "name": "Anderson",
+          "pos": "CM",
+          "role": "starter",
+          "off": 46
+        },
+        {
+          "name": "Michael Carrick",
+          "pos": "DM",
+          "role": "starter"
+        },
+        {
+          "name": "Ryan Giggs",
+          "pos": "CM",
+          "role": "starter",
+          "off": 75
+        },
+        {
+          "name": "Park Ji-sung",
+          "pos": "RW",
+          "role": "starter",
+          "off": 66
+        },
+        {
+          "name": "Wayne Rooney",
+          "pos": "LW",
+          "role": "starter"
+        },
+        {
+          "name": "Cristiano Ronaldo",
+          "pos": "ST",
+          "role": "starter"
+        },
+        {
+          "name": "Carlos Tevez",
+          "pos": "FW",
+          "role": "sub_used",
+          "on": 46,
+          "for": "Anderson"
+        },
+        {
+          "name": "Dimitar Berbatov",
+          "pos": "FW",
+          "role": "sub_used",
+          "on": 66,
+          "for": "Park Ji-sung",
+          "rarity": 15.0
+        },
+        {
+          "name": "Paul Scholes",
+          "pos": "MF",
+          "role": "sub_used",
+          "on": 75,
+          "for": "Ryan Giggs"
+        }
+      ]
+    },
+    {
+      "id": "alltime-milan",
+      "kind": "all_time",
+      "competition": "All-time XI",
+      "team": "AC Milan",
+      "basis": "Most appearances (all competitions) · players since 2000",
+      "formation": "4-3-3",
+      "verification": {
+        "xi": "single_source"
+      },
+      "sources": [
+        "Wikipedia: https://en.wikipedia.org/wiki/List_of_AC_Milan_players"
+      ],
+      "flags": [
+        "Selection: top GK, 4 defenders, 3 midfielders, 3 forwards by apps among players with the team after 2000 (career totals; ties broken by the later career end). Arranged right to left on the pitch by usual role.",
+        "Counts as of December 2026 from the Wikipedia list: Christian Abbiati 380, Ignazio Abate 306, Alessandro Costacurta 663, Alessandro Nesta 326, Paolo Maldini 902, Gennaro Gattuso 468, Massimo Ambrosini 489, Clarence Seedorf 432, Filippo Inzaghi 300, Andriy Shevchenko 322, Rafael Leão 291"
+      ],
+      "squad": [
+        {
+          "name": "Christian Abbiati",
+          "pos": "GK",
+          "role": "starter",
+          "apps": 380,
+          "years": "1999–2016",
+          "rarity": 15.0
+        },
+        {
+          "name": "Ignazio Abate",
+          "pos": "RB",
+          "role": "starter",
+          "apps": 306,
+          "years": "2003–2019",
+          "rarity": 15.0
+        },
+        {
+          "name": "Alessandro Costacurta",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 663,
+          "years": "1986–2007"
+        },
+        {
+          "name": "Alessandro Nesta",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 326,
+          "years": "2002–2012"
+        },
+        {
+          "name": "Paolo Maldini",
+          "pos": "LB",
+          "role": "starter",
+          "apps": 902,
+          "years": "1985–2009"
+        },
+        {
+          "name": "Gennaro Gattuso",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 468,
+          "years": "1999–2012"
+        },
+        {
+          "name": "Massimo Ambrosini",
+          "pos": "DM",
+          "role": "starter",
+          "apps": 489,
+          "years": "1995–2013"
+        },
+        {
+          "name": "Clarence Seedorf",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 432,
+          "years": "2002–2012"
+        },
+        {
+          "name": "Filippo Inzaghi",
+          "pos": "RW",
+          "role": "starter",
+          "apps": 300,
+          "years": "2001–2012"
+        },
+        {
+          "name": "Andriy Shevchenko",
+          "pos": "ST",
+          "role": "starter",
+          "apps": 322,
+          "years": "1999–2009"
+        },
+        {
+          "name": "Rafael Leão",
+          "pos": "LW",
+          "role": "starter",
+          "apps": 291,
+          "years": "2019–2026"
+        }
+      ]
+    },
+    {
+      "id": "2022-wc-final-france",
+      "date": "2022-12-18",
+      "competition": "FIFA World Cup Final",
+      "team": "France",
+      "opponent": "Argentina",
+      "result": "3-3 aet, lost 2-4 on penalties",
+      "formation": "4-2-3-1",
+      "verification": {
+        "xi": "verified",
+        "subs_used": "verified"
+      },
+      "sources": [
+        "FIFA Post Match Summary Report PDF: https://www.fifatrainingcentre.com/media/native/world-cup-2022/report_128083.pdf",
+        "ESPN line-ups (sub pairings): https://www.espn.com/soccer/lineups/_/gameId/633850",
+        "Wikipedia line-up table: https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_final"
+      ],
+      "flags": [
+        "XI, positions and every substitution cross-checked: Wikipedia line-up table + FIFA Post Match Summary Report PDF + ESPN line-ups (sub pairings)",
+        "Repeated positions ordered right to left as in the Wikipedia table / official pitch diagram",
+        "Seed rarity for players new to puzzles derived from Wikipedia fame (sitelinks)",
+        "FIFA's report gives 4-1-2-3; Wikipedia and ESPN 4-2-3-1 (used)"
+      ],
+      "squad": [
+        {
+          "name": "Hugo Lloris",
+          "pos": "GK",
+          "role": "starter"
+        },
+        {
+          "name": "Jules Koundé",
+          "pos": "RB",
+          "role": "starter",
+          "off": 120
+        },
+        {
+          "name": "Raphaël Varane",
+          "pos": "CB",
+          "role": "starter",
+          "off": 113
+        },
+        {
+          "name": "Dayot Upamecano",
+          "pos": "CB",
+          "role": "starter"
+        },
+        {
+          "name": "Théo Hernandez",
+          "pos": "LB",
+          "role": "starter",
+          "off": 71,
+          "rarity": 15.0,
+          "short": "Théo"
+        },
+        {
+          "name": "Aurélien Tchouaméni",
+          "pos": "DM",
+          "role": "starter",
+          "rarity": 15.0
+        },
+        {
+          "name": "Adrien Rabiot",
+          "pos": "DM",
+          "role": "starter",
+          "off": 96
+        },
+        {
+          "name": "Ousmane Dembélé",
+          "pos": "RW",
+          "role": "starter",
+          "off": 41
+        },
+        {
+          "name": "Antoine Griezmann",
+          "pos": "CAM",
+          "role": "starter",
+          "off": 71
+        },
+        {
+          "name": "Kylian Mbappé",
+          "pos": "LW",
+          "role": "starter"
+        },
+        {
+          "name": "Olivier Giroud",
+          "pos": "ST",
+          "role": "starter",
+          "off": 41
+        },
+        {
+          "name": "Randal Kolo Muani",
+          "pos": "FW",
+          "role": "sub_used",
+          "on": 41,
+          "for": "Ousmane Dembélé",
+          "rarity": 9.0,
+          "short": "Kolo Muani",
+          "aliases": [
+            "kolo muani",
+            "kolo"
+          ]
+        },
+        {
+          "name": "Marcus Thuram",
+          "pos": "FW",
+          "role": "sub_used",
+          "on": 41,
+          "for": "Olivier Giroud",
+          "rarity": 9.0
+        },
+        {
+          "name": "Kingsley Coman",
+          "pos": "FW",
+          "role": "sub_used",
+          "on": 71,
+          "for": "Antoine Griezmann"
+        },
+        {
+          "name": "Eduardo Camavinga",
+          "pos": "MF",
+          "role": "sub_used",
+          "on": 71,
+          "for": "Théo Hernandez",
+          "rarity": 15.0
+        },
+        {
+          "name": "Youssouf Fofana",
+          "pos": "MF",
+          "role": "sub_used",
+          "on": 96,
+          "for": "Adrien Rabiot",
+          "rarity": 4.8
+        },
+        {
+          "name": "Ibrahima Konaté",
+          "pos": "DF",
+          "role": "sub_used",
+          "on": 113,
+          "for": "Raphaël Varane",
+          "rarity": 9.0
+        },
+        {
+          "name": "Axel Disasi",
+          "pos": "DF",
+          "role": "sub_used",
+          "on": 120,
+          "for": "Jules Koundé",
+          "rarity": 4.8
         }
       ]
     },
@@ -5053,6 +5612,333 @@
       ]
     },
     {
+      "id": "alltime-bayern",
+      "kind": "all_time",
+      "competition": "All-time XI",
+      "team": "Bayern Munich",
+      "basis": "Most league appearances · players since 2000",
+      "formation": "4-3-3",
+      "verification": {
+        "xi": "single_source"
+      },
+      "sources": [
+        "Wikipedia: https://en.wikipedia.org/wiki/List_of_FC_Bayern_Munich_players"
+      ],
+      "flags": [
+        "Selection: top GK, 4 defenders, 3 midfielders, 3 forwards by apps among players with the team after 2000 (career totals; ties broken by the later career end). Arranged right to left on the pitch by usual role.",
+        "Counts as of December 2026 from the Wikipedia list: Oliver Kahn 429, Joshua Kimmich 324, Jérôme Boateng 229, David Alaba 281, Philipp Lahm 332, Lothar Matthäus 302, Bastian Schweinsteiger 342, Mehmet Scholl 334, Thomas Müller 503, Robert Lewandowski 253, Claudio Pizarro 224"
+      ],
+      "squad": [
+        {
+          "name": "Oliver Kahn",
+          "pos": "GK",
+          "role": "starter",
+          "apps": 429,
+          "years": "1994–2008"
+        },
+        {
+          "name": "Joshua Kimmich",
+          "pos": "RB",
+          "role": "starter",
+          "apps": 324,
+          "years": "2015–present"
+        },
+        {
+          "name": "Jérôme Boateng",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 229,
+          "years": "2011–2021"
+        },
+        {
+          "name": "David Alaba",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 281,
+          "years": "2010–2021"
+        },
+        {
+          "name": "Philipp Lahm",
+          "pos": "LB",
+          "role": "starter",
+          "apps": 332,
+          "years": "2002–2017"
+        },
+        {
+          "name": "Lothar Matthäus",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 302,
+          "years": "1984–2000",
+          "rarity": 35.0,
+          "short": "Matthäus"
+        },
+        {
+          "name": "Bastian Schweinsteiger",
+          "pos": "DM",
+          "role": "starter",
+          "apps": 342,
+          "years": "2002–2015"
+        },
+        {
+          "name": "Mehmet Scholl",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 334,
+          "years": "1992–2007"
+        },
+        {
+          "name": "Thomas Müller",
+          "pos": "RW",
+          "role": "starter",
+          "apps": 503,
+          "years": "2008–2025"
+        },
+        {
+          "name": "Robert Lewandowski",
+          "pos": "ST",
+          "role": "starter",
+          "apps": 253,
+          "years": "2014–2022"
+        },
+        {
+          "name": "Claudio Pizarro",
+          "pos": "LW",
+          "role": "starter",
+          "apps": 224,
+          "years": "2001–2015",
+          "rarity": 15.0
+        }
+      ]
+    },
+    {
+      "id": "2021-euro-final-england",
+      "date": "2021-07-11",
+      "competition": "UEFA Euro 2020 Final",
+      "team": "England",
+      "opponent": "Italy",
+      "result": "1-1 aet, lost 2-3 on penalties",
+      "formation": "3-4-3",
+      "verification": {
+        "xi": "verified",
+        "subs_used": "verified"
+      },
+      "sources": [
+        "UEFA Full Time Report PDF: https://www.uefa.com/newsfiles/EURO/2020/2024491_FR.pdf",
+        "Wikipedia line-up table: https://en.wikipedia.org/wiki/UEFA_Euro_2020_final"
+      ],
+      "flags": [
+        "XI, positions and every substitution cross-checked: Wikipedia line-up table + UEFA Full Time Report PDF",
+        "Repeated positions ordered right to left as in the Wikipedia table / official pitch diagram",
+        "Seed rarity for players new to puzzles derived from Wikipedia fame (sitelinks)",
+        "Saka on / Trippier off at 70' per the UEFA report (Wikipedia: 71')"
+      ],
+      "squad": [
+        {
+          "name": "Jordan Pickford",
+          "pos": "GK",
+          "role": "starter"
+        },
+        {
+          "name": "Kyle Walker",
+          "pos": "CB",
+          "role": "starter",
+          "off": 120
+        },
+        {
+          "name": "John Stones",
+          "pos": "CB",
+          "role": "starter"
+        },
+        {
+          "name": "Harry Maguire",
+          "pos": "CB",
+          "role": "starter",
+          "rarity": 30.0
+        },
+        {
+          "name": "Kieran Trippier",
+          "pos": "RWB",
+          "role": "starter",
+          "off": 70
+        },
+        {
+          "name": "Luke Shaw",
+          "pos": "LWB",
+          "role": "starter",
+          "rarity": 25.0
+        },
+        {
+          "name": "Kalvin Phillips",
+          "pos": "CM",
+          "role": "starter",
+          "rarity": 15.0
+        },
+        {
+          "name": "Declan Rice",
+          "pos": "CM",
+          "role": "starter",
+          "off": 74
+        },
+        {
+          "name": "Raheem Sterling",
+          "pos": "RW",
+          "role": "starter",
+          "rarity": 25.0
+        },
+        {
+          "name": "Mason Mount",
+          "pos": "LW",
+          "role": "starter",
+          "off": 99
+        },
+        {
+          "name": "Harry Kane",
+          "pos": "ST",
+          "role": "starter"
+        },
+        {
+          "name": "Bukayo Saka",
+          "pos": "MF",
+          "role": "sub_used",
+          "on": 70,
+          "for": "Kieran Trippier",
+          "rarity": 15.0
+        },
+        {
+          "name": "Jordan Henderson",
+          "pos": "MF",
+          "role": "sub_used",
+          "on": 74,
+          "for": "Declan Rice",
+          "off": 120
+        },
+        {
+          "name": "Jack Grealish",
+          "pos": "MF",
+          "role": "sub_used",
+          "on": 99,
+          "for": "Mason Mount"
+        },
+        {
+          "name": "Marcus Rashford",
+          "pos": "FW",
+          "role": "sub_used",
+          "on": 120,
+          "for": "Jordan Henderson"
+        },
+        {
+          "name": "Jadon Sancho",
+          "pos": "MF",
+          "role": "sub_used",
+          "on": 120,
+          "for": "Kyle Walker",
+          "rarity": 15.0
+        }
+      ]
+    },
+    {
+      "id": "alltime-liverpool",
+      "kind": "all_time",
+      "competition": "All-time XI",
+      "team": "Liverpool",
+      "basis": "Most appearances (all competitions) · players since 2000",
+      "formation": "4-3-3",
+      "verification": {
+        "xi": "single_source"
+      },
+      "sources": [
+        "Wikipedia: https://en.wikipedia.org/wiki/List_of_Liverpool_F.C._players",
+        "StatMuse Premier League appearances (cross-check of the ranking): https://www.statmuse.com/fc/ask/most-premier-league-appearances-for-liverpool-all-time"
+      ],
+      "flags": [
+        "Selection: top GK, 4 defenders, 3 midfielders, 3 forwards by apps among players with the team after 2000 (career totals; ties broken by the later career end). Arranged right to left on the pitch by usual role.",
+        "Counts as of December 2026 from the Wikipedia list: Pepe Reina 394, Jamie Carragher 737, Sami Hyypiä 464, Virgil van Dijk 394, Andy Robertson 378, Jordan Henderson 492, Lucas Leiva 345, Steven Gerrard 710, Mohamed Salah 442, Robbie Fowler 369, Roberto Firmino 362"
+      ],
+      "squad": [
+        {
+          "name": "Pepe Reina",
+          "pos": "GK",
+          "role": "starter",
+          "apps": 394,
+          "years": "2005–2014"
+        },
+        {
+          "name": "Jamie Carragher",
+          "pos": "RB",
+          "role": "starter",
+          "apps": 737,
+          "years": "1996–2013"
+        },
+        {
+          "name": "Sami Hyypiä",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 464,
+          "years": "1999–2009"
+        },
+        {
+          "name": "Virgil van Dijk",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 394,
+          "years": "2018–present"
+        },
+        {
+          "name": "Andy Robertson",
+          "pos": "LB",
+          "role": "starter",
+          "apps": 378,
+          "years": "2017–2026"
+        },
+        {
+          "name": "Jordan Henderson",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 492,
+          "years": "2011–2023"
+        },
+        {
+          "name": "Lucas Leiva",
+          "pos": "DM",
+          "role": "starter",
+          "apps": 345,
+          "years": "2007–2017",
+          "rarity": 15.0,
+          "short": "Lucas"
+        },
+        {
+          "name": "Steven Gerrard",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 710,
+          "years": "1998–2015"
+        },
+        {
+          "name": "Mohamed Salah",
+          "pos": "RW",
+          "role": "starter",
+          "apps": 442,
+          "years": "2017–2026"
+        },
+        {
+          "name": "Robbie Fowler",
+          "pos": "ST",
+          "role": "starter",
+          "apps": 369,
+          "years": "1993–2007",
+          "rarity": 8.0
+        },
+        {
+          "name": "Roberto Firmino",
+          "pos": "LW",
+          "role": "starter",
+          "apps": 362,
+          "years": "2015–2023"
+        }
+      ]
+    },
+    {
       "id": "2006-ucl-final-barcelona",
       "date": "2006-05-17",
       "competition": "UEFA Champions League Final",
@@ -5164,6 +6050,111 @@
       ]
     },
     {
+      "id": "alltime-atletico",
+      "kind": "all_time",
+      "competition": "All-time XI",
+      "team": "Atlético Madrid",
+      "basis": "Most appearances (all competitions) · players since 2000",
+      "formation": "4-3-3",
+      "verification": {
+        "xi": "single_source"
+      },
+      "sources": [
+        "Wikipedia: https://en.wikipedia.org/wiki/List_of_Atlético_Madrid_players"
+      ],
+      "flags": [
+        "Selection: top GK, 4 defenders, 3 midfielders, 3 forwards by apps among players with the team after 2000 (career totals; ties broken by the later career end). Arranged right to left on the pitch by usual role.",
+        "Counts as of December 2026 from the Wikipedia list: Jan Oblak 538, Juanfran 355, Diego Godín 389, José Giménez 382, Carlos Aguilera 456, Saúl Ñíguez 427, Gabriel Fernández Arena 417, Koke 740, Ángel Correa 469, Fernando Torres 404, Antoine Griezmann 501",
+        "Some broad positions (GK/DF/MF/FW) filled from the players' known roles where the list gives none"
+      ],
+      "squad": [
+        {
+          "name": "Jan Oblak",
+          "pos": "GK",
+          "role": "starter",
+          "apps": 538,
+          "years": "2014–present"
+        },
+        {
+          "name": "Juanfran Torres",
+          "pos": "RB",
+          "role": "starter",
+          "apps": 355,
+          "years": "2011–2019",
+          "short": "Juanfran"
+        },
+        {
+          "name": "Diego Godín",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 389,
+          "years": "2010–2019"
+        },
+        {
+          "name": "José María Giménez",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 382,
+          "years": "2013–present",
+          "rarity": 15.0,
+          "short": "Giménez"
+        },
+        {
+          "name": "Carlos Aguilera",
+          "pos": "LB",
+          "role": "starter",
+          "apps": 456,
+          "years": "1987–2005",
+          "rarity": 4.0
+        },
+        {
+          "name": "Saúl Ñíguez",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 427,
+          "years": "2012–2024",
+          "short": "Saúl"
+        },
+        {
+          "name": "Gabriel Fernández Arena",
+          "pos": "DM",
+          "role": "starter",
+          "apps": 417,
+          "years": "2003–2018",
+          "short": "Gabi"
+        },
+        {
+          "name": "Koke",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 740,
+          "years": "2009–present"
+        },
+        {
+          "name": "Ángel Correa",
+          "pos": "RW",
+          "role": "starter",
+          "apps": 469,
+          "years": "2015–2025",
+          "rarity": 15.0
+        },
+        {
+          "name": "Fernando Torres",
+          "pos": "ST",
+          "role": "starter",
+          "apps": 404,
+          "years": "2000–2018"
+        },
+        {
+          "name": "Antoine Griezmann",
+          "pos": "LW",
+          "role": "starter",
+          "apps": 501,
+          "years": "2014–present"
+        }
+      ]
+    },
+    {
       "id": "2013-ucl-final-bayern",
       "date": "2013-05-25",
       "competition": "UEFA Champions League Final",
@@ -5264,6 +6255,447 @@
           "on": 90,
           "for": "Mario Mandžukić",
           "rarity": 25.0
+        }
+      ]
+    },
+    {
+      "id": "2022-ucl-final-real-madrid",
+      "date": "2022-05-28",
+      "competition": "UEFA Champions League Final",
+      "team": "Real Madrid",
+      "opponent": "Liverpool",
+      "result": "1-0",
+      "formation": "4-3-3",
+      "verification": {
+        "xi": "verified",
+        "subs_used": "verified"
+      },
+      "sources": [
+        "UEFA Full Time Report PDF: https://www.uefa.com/newsfiles/UCL/2022/2034586_FR.pdf",
+        "Wikipedia line-up table: https://en.wikipedia.org/wiki/2022_UEFA_Champions_League_final"
+      ],
+      "flags": [
+        "XI, positions and every substitution cross-checked: Wikipedia line-up table + UEFA Full Time Report PDF",
+        "Repeated positions ordered right to left as in the Wikipedia table / official pitch diagram",
+        "Seed rarity for players new to puzzles derived from Wikipedia fame (sitelinks)"
+      ],
+      "squad": [
+        {
+          "name": "Thibaut Courtois",
+          "pos": "GK",
+          "role": "starter"
+        },
+        {
+          "name": "Dani Carvajal",
+          "pos": "RB",
+          "role": "starter"
+        },
+        {
+          "name": "Éder Militão",
+          "pos": "CB",
+          "role": "starter",
+          "rarity": 15.0
+        },
+        {
+          "name": "David Alaba",
+          "pos": "CB",
+          "role": "starter"
+        },
+        {
+          "name": "Ferland Mendy",
+          "pos": "LB",
+          "role": "starter",
+          "rarity": 15.0
+        },
+        {
+          "name": "Luka Modrić",
+          "pos": "CM",
+          "role": "starter",
+          "off": 90
+        },
+        {
+          "name": "Casemiro",
+          "pos": "DM",
+          "role": "starter"
+        },
+        {
+          "name": "Toni Kroos",
+          "pos": "CM",
+          "role": "starter"
+        },
+        {
+          "name": "Federico Valverde",
+          "pos": "RW",
+          "role": "starter",
+          "off": 86,
+          "rarity": 25.0
+        },
+        {
+          "name": "Karim Benzema",
+          "pos": "ST",
+          "role": "starter"
+        },
+        {
+          "name": "Vinícius Júnior",
+          "pos": "LW",
+          "role": "starter",
+          "off": 90
+        },
+        {
+          "name": "Eduardo Camavinga",
+          "pos": "MF",
+          "role": "sub_used",
+          "on": 86,
+          "for": "Federico Valverde",
+          "rarity": 15.0
+        },
+        {
+          "name": "Dani Ceballos",
+          "pos": "MF",
+          "role": "sub_used",
+          "on": 90,
+          "for": "Luka Modrić",
+          "rarity": 9.0
+        },
+        {
+          "name": "Rodrygo",
+          "pos": "FW",
+          "role": "sub_used",
+          "on": 90,
+          "for": "Vinícius Júnior",
+          "rarity": 15.0
+        }
+      ]
+    },
+    {
+      "id": "alltime-por",
+      "kind": "all_time",
+      "competition": "All-time XI",
+      "team": "Portugal",
+      "basis": "Most caps · players since 2000",
+      "formation": "4-3-3",
+      "verification": {
+        "xi": "single_source"
+      },
+      "sources": [
+        "Wikipedia: https://en.wikipedia.org/wiki/List_of_Portugal_international_footballers"
+      ],
+      "flags": [
+        "Selection: top GK, 4 defenders, 3 midfielders, 3 forwards by caps among players with the team after 2000 (career totals; ties broken by the later career end). Arranged right to left on the pitch by usual role.",
+        "Counts as of December 2026 from the Wikipedia list: Rui Patrício 108, Pepe 141, Fernando Couto 110, Ricardo Carvalho 89, Bruno Alves 96, Luís Figo 127, João Moutinho 146, Bernardo Silva 114, João Pinto 81, Pauleta 88, Cristiano Ronaldo 234"
+      ],
+      "squad": [
+        {
+          "name": "Rui Patrício",
+          "pos": "GK",
+          "role": "starter",
+          "apps": 108,
+          "years": "2010–2024",
+          "short": "Rui Patrício"
+        },
+        {
+          "name": "Pepe",
+          "pos": "RB",
+          "role": "starter",
+          "apps": 141,
+          "years": "2007–2024"
+        },
+        {
+          "name": "Fernando Couto",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 110,
+          "years": "1990–2004",
+          "rarity": 8.0
+        },
+        {
+          "name": "Ricardo Carvalho",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 89,
+          "years": "2003–2016"
+        },
+        {
+          "name": "Bruno Alves",
+          "pos": "LB",
+          "role": "starter",
+          "apps": 96,
+          "years": "2007–2018",
+          "rarity": 25.0,
+          "short": "Bruno Alves"
+        },
+        {
+          "name": "Luís Figo",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 127,
+          "years": "1991–2006"
+        },
+        {
+          "name": "João Moutinho",
+          "pos": "DM",
+          "role": "starter",
+          "apps": 146,
+          "years": "2005–2022"
+        },
+        {
+          "name": "Bernardo Silva",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 114,
+          "years": "2015–2015",
+          "short": "Bernardo"
+        },
+        {
+          "name": "João Vieira Pinto",
+          "pos": "RW",
+          "role": "starter",
+          "apps": 81,
+          "years": "1991–2002",
+          "rarity": 8.0,
+          "short": "João Pinto"
+        },
+        {
+          "name": "Pauleta",
+          "pos": "ST",
+          "role": "starter",
+          "apps": 88,
+          "years": "1997–2006"
+        },
+        {
+          "name": "Cristiano Ronaldo",
+          "pos": "LW",
+          "role": "starter",
+          "apps": 234,
+          "years": "2003–2026",
+          "short": "Ronaldo"
+        }
+      ]
+    },
+    {
+      "id": "2016-ucl-final-atletico",
+      "date": "2016-05-28",
+      "competition": "UEFA Champions League Final",
+      "team": "Atlético Madrid",
+      "opponent": "Real Madrid",
+      "result": "1-1 aet, lost 3-5 on penalties",
+      "formation": "4-4-2",
+      "verification": {
+        "xi": "verified",
+        "subs_used": "verified"
+      },
+      "sources": [
+        "UEFA Full Time Report PDF: https://www.uefa.com/newsfiles/UCL/2016/2015789_FR.pdf",
+        "Wikipedia line-up table: https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final"
+      ],
+      "flags": [
+        "XI, positions and every substitution cross-checked: Wikipedia line-up table + UEFA Full Time Report PDF",
+        "Repeated positions ordered right to left as in the Wikipedia table / official pitch diagram",
+        "Seed rarity for players new to puzzles derived from Wikipedia fame (sitelinks)"
+      ],
+      "squad": [
+        {
+          "name": "Jan Oblak",
+          "pos": "GK",
+          "role": "starter",
+          "rarity": 15.0
+        },
+        {
+          "name": "Juanfran Torres",
+          "pos": "RB",
+          "role": "starter",
+          "rarity": 12.0,
+          "short": "Juanfran"
+        },
+        {
+          "name": "Stefan Savić",
+          "pos": "CB",
+          "role": "starter",
+          "rarity": 15.0
+        },
+        {
+          "name": "Diego Godín",
+          "pos": "CB",
+          "role": "starter",
+          "rarity": 25.0
+        },
+        {
+          "name": "Filipe Luís",
+          "pos": "LB",
+          "role": "starter",
+          "off": 109,
+          "rarity": 15.0,
+          "short": "Filipe Luís"
+        },
+        {
+          "name": "Saúl Ñíguez",
+          "pos": "RM",
+          "role": "starter",
+          "rarity": 15.0,
+          "short": "Saúl",
+          "aliases": [
+            "saul"
+          ]
+        },
+        {
+          "name": "Gabriel Fernández Arena",
+          "pos": "CM",
+          "role": "starter",
+          "rarity": 8.0,
+          "short": "Gabi",
+          "aliases": [
+            "gabi"
+          ]
+        },
+        {
+          "name": "Augusto Fernández",
+          "pos": "CM",
+          "role": "starter",
+          "off": 46,
+          "rarity": 8.0,
+          "short": "Augusto"
+        },
+        {
+          "name": "Koke",
+          "pos": "LM",
+          "role": "starter",
+          "off": 116,
+          "rarity": 25.0
+        },
+        {
+          "name": "Antoine Griezmann",
+          "pos": "ST",
+          "role": "starter"
+        },
+        {
+          "name": "Fernando Torres",
+          "pos": "ST",
+          "role": "starter"
+        },
+        {
+          "name": "Yannick Carrasco",
+          "pos": "MF",
+          "role": "sub_used",
+          "on": 46,
+          "for": "Augusto Fernández",
+          "rarity": 9.0
+        },
+        {
+          "name": "Lucas Hernandez",
+          "pos": "DF",
+          "role": "sub_used",
+          "on": 109,
+          "for": "Filipe Luís",
+          "short": "Lucas Hernández"
+        },
+        {
+          "name": "Thomas Partey",
+          "pos": "MF",
+          "role": "sub_used",
+          "on": 116,
+          "for": "Koke",
+          "rarity": 9.0
+        }
+      ]
+    },
+    {
+      "id": "alltime-chelsea",
+      "kind": "all_time",
+      "competition": "All-time XI",
+      "team": "Chelsea",
+      "basis": "Most appearances (all competitions) · players since 2000",
+      "formation": "4-3-3",
+      "verification": {
+        "xi": "single_source"
+      },
+      "sources": [
+        "Wikipedia: https://en.wikipedia.org/wiki/List_of_Chelsea_F.C._players",
+        "StatMuse Premier League appearances (cross-check of the ranking): https://www.statmuse.com/fc/ask/most-premier-league-appearances-for-chelsea-all-time"
+      ],
+      "flags": [
+        "Selection: top GK, 4 defenders, 3 midfielders, 3 forwards by apps among players with the team after 2000 (career totals; ties broken by the later career end). Arranged right to left on the pitch by usual role.",
+        "Counts as of December 2026 from the Wikipedia list: Petr Čech 494, Branislav Ivanović 377, John Terry 717, César Azpilicueta 508, Ashley Cole 338, Frank Lampard 648, John Obi Mikel 372, Dennis Wise 445, Willian 339, Didier Drogba 381, Eden Hazard 352"
+      ],
+      "squad": [
+        {
+          "name": "Petr Čech",
+          "pos": "GK",
+          "role": "starter",
+          "apps": 494,
+          "years": "2004–2015"
+        },
+        {
+          "name": "Branislav Ivanović",
+          "pos": "RB",
+          "role": "starter",
+          "apps": 377,
+          "years": "2008–2017",
+          "rarity": 25.0
+        },
+        {
+          "name": "John Terry",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 717,
+          "years": "1998–2017"
+        },
+        {
+          "name": "César Azpilicueta",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 508,
+          "years": "2012–2023"
+        },
+        {
+          "name": "Ashley Cole",
+          "pos": "LB",
+          "role": "starter",
+          "apps": 338,
+          "years": "2006–2014",
+          "short": "A. Cole"
+        },
+        {
+          "name": "Frank Lampard",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 648,
+          "years": "2001–2014"
+        },
+        {
+          "name": "John Obi Mikel",
+          "pos": "DM",
+          "role": "starter",
+          "apps": 372,
+          "years": "2006–2017"
+        },
+        {
+          "name": "Dennis Wise",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 445,
+          "years": "1990–2001",
+          "rarity": 8.0
+        },
+        {
+          "name": "Willian",
+          "pos": "RW",
+          "role": "starter",
+          "apps": 339,
+          "years": "2013–2020"
+        },
+        {
+          "name": "Didier Drogba",
+          "pos": "ST",
+          "role": "starter",
+          "apps": 381,
+          "years": "2004–2015"
+        },
+        {
+          "name": "Eden Hazard",
+          "pos": "LW",
+          "role": "starter",
+          "apps": 352,
+          "years": "2012–2019"
         }
       ]
     },
@@ -5382,6 +6814,106 @@
       ]
     },
     {
+      "id": "alltime-bel",
+      "kind": "all_time",
+      "competition": "All-time XI",
+      "team": "Belgium",
+      "basis": "Most caps · players since 2000",
+      "formation": "4-3-3",
+      "verification": {
+        "xi": "single_source"
+      },
+      "sources": [
+        "Wikipedia: https://en.wikipedia.org/wiki/List_of_Belgium_international_footballers"
+      ],
+      "flags": [
+        "Selection: top GK, 4 defenders, 3 midfielders, 3 forwards by caps among players with the team after 2000 (career totals; ties broken by the later career end). Arranged right to left on the pitch by usual role.",
+        "Counts as of December 2026 from the Wikipedia list: Thibaut Courtois 115, Toby Alderweireld 127, Vincent Kompany 89, Thomas Vermaelen 85, Jan Vertonghen 157, Kevin De Bruyne 125, Axel Witsel 140, Timmy Simons 94, Dries Mertens 109, Romelu Lukaku 133, Eden Hazard 126",
+        "Some broad positions (GK/DF/MF/FW) filled from the players' known roles where the list gives none"
+      ],
+      "squad": [
+        {
+          "name": "Thibaut Courtois",
+          "pos": "GK",
+          "role": "starter",
+          "apps": 115,
+          "years": "2011–2026"
+        },
+        {
+          "name": "Toby Alderweireld",
+          "pos": "RB",
+          "role": "starter",
+          "apps": 127,
+          "years": "2009–2022"
+        },
+        {
+          "name": "Vincent Kompany",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 89,
+          "years": "2004–2019"
+        },
+        {
+          "name": "Thomas Vermaelen",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 85,
+          "years": "2006–2021",
+          "rarity": 25.0
+        },
+        {
+          "name": "Jan Vertonghen",
+          "pos": "LB",
+          "role": "starter",
+          "apps": 157,
+          "years": "2007–2024"
+        },
+        {
+          "name": "Kevin De Bruyne",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 125,
+          "years": "2010–2026"
+        },
+        {
+          "name": "Axel Witsel",
+          "pos": "DM",
+          "role": "starter",
+          "apps": 140,
+          "years": "2008–2026"
+        },
+        {
+          "name": "Timmy Simons",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 94,
+          "years": "2001–2016",
+          "rarity": 8.0
+        },
+        {
+          "name": "Dries Mertens",
+          "pos": "RW",
+          "role": "starter",
+          "apps": 109,
+          "years": "2022–2022"
+        },
+        {
+          "name": "Romelu Lukaku",
+          "pos": "ST",
+          "role": "starter",
+          "apps": 133,
+          "years": "2026–2026"
+        },
+        {
+          "name": "Eden Hazard",
+          "pos": "LW",
+          "role": "starter",
+          "apps": 126,
+          "years": "2008–2022"
+        }
+      ]
+    },
+    {
       "id": "2006-wc-final-france",
       "date": "2006-07-09",
       "competition": "FIFA World Cup Final",
@@ -5493,6 +7025,217 @@
           "on": 107,
           "for": "Thierry Henry",
           "rarity": 8.0
+        }
+      ]
+    },
+    {
+      "id": "2007-ucl-final-liverpool",
+      "date": "2007-05-23",
+      "competition": "UEFA Champions League Final",
+      "team": "Liverpool",
+      "opponent": "AC Milan",
+      "result": "lost 1-2",
+      "formation": "4-2-3-1",
+      "verification": {
+        "xi": "verified",
+        "subs_used": "verified"
+      },
+      "sources": [
+        "UEFA Full Time Report PDF: https://www.uefa.com/newsfiles/UCL/2006/300099_FR.pdf",
+        "Wikipedia line-up table: https://en.wikipedia.org/wiki/2007_UEFA_Champions_League_final"
+      ],
+      "flags": [
+        "XI, positions and every substitution cross-checked: Wikipedia line-up table + UEFA Full Time Report PDF",
+        "Repeated positions ordered right to left as in the Wikipedia table / official pitch diagram",
+        "Seed rarity for players new to puzzles derived from Wikipedia fame (sitelinks)"
+      ],
+      "squad": [
+        {
+          "name": "Pepe Reina",
+          "pos": "GK",
+          "role": "starter"
+        },
+        {
+          "name": "Steve Finnan",
+          "pos": "RB",
+          "role": "starter",
+          "off": 88
+        },
+        {
+          "name": "Jamie Carragher",
+          "pos": "CB",
+          "role": "starter"
+        },
+        {
+          "name": "Daniel Agger",
+          "pos": "CB",
+          "role": "starter",
+          "rarity": 15.0
+        },
+        {
+          "name": "John Arne Riise",
+          "pos": "LB",
+          "role": "starter"
+        },
+        {
+          "name": "Xabi Alonso",
+          "pos": "DM",
+          "role": "starter"
+        },
+        {
+          "name": "Javier Mascherano",
+          "pos": "DM",
+          "role": "starter",
+          "off": 78
+        },
+        {
+          "name": "Jermaine Pennant",
+          "pos": "RW",
+          "role": "starter",
+          "rarity": 8.0
+        },
+        {
+          "name": "Boudewijn Zenden",
+          "pos": "LW",
+          "role": "starter",
+          "off": 59,
+          "rarity": 8.0
+        },
+        {
+          "name": "Steven Gerrard",
+          "pos": "CAM",
+          "role": "starter"
+        },
+        {
+          "name": "Dirk Kuyt",
+          "pos": "ST",
+          "role": "starter"
+        },
+        {
+          "name": "Harry Kewell",
+          "pos": "FW",
+          "role": "sub_used",
+          "on": 59,
+          "for": "Boudewijn Zenden"
+        },
+        {
+          "name": "Peter Crouch",
+          "pos": "FW",
+          "role": "sub_used",
+          "on": 78,
+          "for": "Javier Mascherano"
+        },
+        {
+          "name": "Álvaro Arbeloa",
+          "pos": "DF",
+          "role": "sub_used",
+          "on": 88,
+          "for": "Steve Finnan",
+          "rarity": 15.0
+        }
+      ]
+    },
+    {
+      "id": "alltime-juve",
+      "kind": "all_time",
+      "competition": "All-time XI",
+      "team": "Juventus",
+      "basis": "Most appearances (all competitions) · players since 2000",
+      "formation": "4-3-3",
+      "verification": {
+        "xi": "single_source"
+      },
+      "sources": [
+        "Wikipedia: https://en.wikipedia.org/wiki/List_of_Juventus_FC_players"
+      ],
+      "flags": [
+        "Selection: top GK, 4 defenders, 3 midfielders, 3 forwards by apps among players with the team after 2000 (career totals; ties broken by the later career end). Arranged right to left on the pitch by usual role.",
+        "Counts as of December 2026 from the Wikipedia list: Gianluigi Buffon 685, Gianluca Pessotto 366, Ciro Ferrara 358, Leonardo Bonucci 502, Giorgio Chiellini 561, Claudio Marchisio 389, Alessio Tacchinardi 404, Antonio Conte 419, Paulo Dybala 293, David Trezeguet 320, Alessandro Del Piero 705"
+      ],
+      "squad": [
+        {
+          "name": "Gianluigi Buffon",
+          "pos": "GK",
+          "role": "starter",
+          "apps": 685,
+          "years": "2001–2021"
+        },
+        {
+          "name": "Gianluca Pessotto",
+          "pos": "RB",
+          "role": "starter",
+          "apps": 366,
+          "years": "1995–2006",
+          "rarity": 8.0
+        },
+        {
+          "name": "Ciro Ferrara",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 358,
+          "years": "1994–2005",
+          "rarity": 8.0
+        },
+        {
+          "name": "Leonardo Bonucci",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 502,
+          "years": "2010–2023",
+          "rarity": 25.0
+        },
+        {
+          "name": "Giorgio Chiellini",
+          "pos": "LB",
+          "role": "starter",
+          "apps": 561,
+          "years": "2004–2022",
+          "rarity": 25.0
+        },
+        {
+          "name": "Claudio Marchisio",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 389,
+          "years": "2006–2018",
+          "rarity": 25.0
+        },
+        {
+          "name": "Alessio Tacchinardi",
+          "pos": "DM",
+          "role": "starter",
+          "apps": 404,
+          "years": "1994–2005",
+          "rarity": 8.0
+        },
+        {
+          "name": "Antonio Conte",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 419,
+          "years": "1991–2004",
+          "rarity": 25.0
+        },
+        {
+          "name": "Paulo Dybala",
+          "pos": "RW",
+          "role": "starter",
+          "apps": 293,
+          "years": "2015–2022"
+        },
+        {
+          "name": "David Trezeguet",
+          "pos": "ST",
+          "role": "starter",
+          "apps": 320,
+          "years": "2000–2010"
+        },
+        {
+          "name": "Alessandro Del Piero",
+          "pos": "LW",
+          "role": "starter",
+          "apps": 705,
+          "years": "1993–2012"
         }
       ]
     },
@@ -5614,6 +7357,334 @@
       ]
     },
     {
+      "id": "alltime-fra",
+      "kind": "all_time",
+      "competition": "All-time XI",
+      "team": "France",
+      "basis": "Most caps · players since 2000",
+      "formation": "4-3-3",
+      "verification": {
+        "xi": "single_source"
+      },
+      "sources": [
+        "Wikipedia: https://en.wikipedia.org/wiki/List_of_France_international_footballers"
+      ],
+      "flags": [
+        "Selection: top GK, 4 defenders, 3 midfielders, 3 forwards by caps among players with the team after 2000 (career totals; ties broken by the later career end). Arranged right to left on the pitch by usual role.",
+        "Counts as of December 2026 from the Wikipedia list: Hugo Lloris 145, Lilian Thuram 142, Marcel Desailly 116, Laurent Blanc 97, Bixente Lizarazu 97, Patrick Vieira 107, Didier Deschamps 103, Zinedine Zidane 108, Antoine Griezmann 137, Olivier Giroud 137, Thierry Henry 123"
+      ],
+      "squad": [
+        {
+          "name": "Hugo Lloris",
+          "pos": "GK",
+          "role": "starter",
+          "apps": 145,
+          "years": "2008–2022"
+        },
+        {
+          "name": "Lilian Thuram",
+          "pos": "RB",
+          "role": "starter",
+          "apps": 142,
+          "years": "1994–2008"
+        },
+        {
+          "name": "Marcel Desailly",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 116,
+          "years": "1993–2004",
+          "rarity": 25.0
+        },
+        {
+          "name": "Laurent Blanc",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 97,
+          "years": "1989–2000",
+          "rarity": 15.0
+        },
+        {
+          "name": "Bixente Lizarazu",
+          "pos": "LB",
+          "role": "starter",
+          "apps": 97,
+          "years": "1992–2004"
+        },
+        {
+          "name": "Patrick Vieira",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 107,
+          "years": "1997–2009"
+        },
+        {
+          "name": "Didier Deschamps",
+          "pos": "DM",
+          "role": "starter",
+          "apps": 103,
+          "years": "1989–2000",
+          "rarity": 25.0
+        },
+        {
+          "name": "Zinedine Zidane",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 108,
+          "years": "1994–2006"
+        },
+        {
+          "name": "Antoine Griezmann",
+          "pos": "RW",
+          "role": "starter",
+          "apps": 137,
+          "years": "2014–2024"
+        },
+        {
+          "name": "Olivier Giroud",
+          "pos": "ST",
+          "role": "starter",
+          "apps": 137,
+          "years": "2011–2024"
+        },
+        {
+          "name": "Thierry Henry",
+          "pos": "LW",
+          "role": "starter",
+          "apps": 123,
+          "years": "1997–2010"
+        }
+      ]
+    },
+    {
+      "id": "2022-wc-qf-netherlands",
+      "date": "2022-12-09",
+      "competition": "FIFA World Cup Quarter-final",
+      "team": "Netherlands",
+      "opponent": "Argentina",
+      "result": "2-2 aet, lost 3-4 on penalties",
+      "formation": "3-5-2",
+      "verification": {
+        "xi": "verified",
+        "subs_used": "verified"
+      },
+      "sources": [
+        "FIFA Post-Match Report PDF: https://www.fifatrainingcentre.com/media/native/world-cup-2022/M57%20Ned%20v%20Arg%20Post-Match%20Report%201.1.pdf",
+        "ESPN line-ups (sub pairings): https://www.espn.com/soccer/lineups/_/gameId/633844",
+        "Wikipedia line-up table: https://en.wikipedia.org/wiki/Battle_of_Lusail"
+      ],
+      "flags": [
+        "XI, positions and every substitution cross-checked: Wikipedia line-up table + FIFA Post-Match Report PDF + ESPN line-ups (sub pairings)",
+        "Repeated positions ordered right to left as in the Wikipedia table / official pitch diagram",
+        "Seed rarity for players new to puzzles derived from Wikipedia fame (sitelinks)"
+      ],
+      "squad": [
+        {
+          "name": "Andries Noppert",
+          "pos": "GK",
+          "role": "starter",
+          "rarity": 8.0
+        },
+        {
+          "name": "Jurriën Timber",
+          "pos": "CB",
+          "role": "starter",
+          "rarity": 15.0
+        },
+        {
+          "name": "Virgil van Dijk",
+          "pos": "CB",
+          "role": "starter"
+        },
+        {
+          "name": "Nathan Aké",
+          "pos": "CB",
+          "role": "starter"
+        },
+        {
+          "name": "Denzel Dumfries",
+          "pos": "RWB",
+          "role": "starter"
+        },
+        {
+          "name": "Daley Blind",
+          "pos": "LWB",
+          "role": "starter",
+          "off": 64
+        },
+        {
+          "name": "Marten de Roon",
+          "pos": "CM",
+          "role": "starter",
+          "off": 46
+        },
+        {
+          "name": "Cody Gakpo",
+          "pos": "CM",
+          "role": "starter",
+          "off": 113
+        },
+        {
+          "name": "Frenkie de Jong",
+          "pos": "CM",
+          "role": "starter"
+        },
+        {
+          "name": "Memphis Depay",
+          "pos": "ST",
+          "role": "starter",
+          "off": 78,
+          "rarity": 25.0
+        },
+        {
+          "name": "Steven Bergwijn",
+          "pos": "ST",
+          "role": "starter",
+          "off": 46,
+          "rarity": 8.0
+        },
+        {
+          "name": "Steven Berghuis",
+          "pos": "MF",
+          "role": "sub_used",
+          "on": 46,
+          "for": "Steven Bergwijn",
+          "rarity": 4.8
+        },
+        {
+          "name": "Teun Koopmeiners",
+          "pos": "MF",
+          "role": "sub_used",
+          "on": 46,
+          "for": "Marten de Roon"
+        },
+        {
+          "name": "Luuk de Jong",
+          "pos": "FW",
+          "role": "sub_used",
+          "on": 64,
+          "for": "Daley Blind",
+          "rarity": 9.0,
+          "short": "Luuk de Jong"
+        },
+        {
+          "name": "Wout Weghorst",
+          "pos": "FW",
+          "role": "sub_used",
+          "on": 78,
+          "for": "Memphis Depay"
+        },
+        {
+          "name": "Noa Lang",
+          "pos": "FW",
+          "role": "sub_used",
+          "on": 113,
+          "for": "Cody Gakpo",
+          "rarity": 4.8
+        }
+      ]
+    },
+    {
+      "id": "alltime-ger",
+      "kind": "all_time",
+      "competition": "All-time XI",
+      "team": "Germany",
+      "basis": "Most caps · players since 2000",
+      "formation": "4-3-3",
+      "verification": {
+        "xi": "single_source"
+      },
+      "sources": [
+        "Wikipedia: https://en.wikipedia.org/wiki/List_of_Germany_international_footballers"
+      ],
+      "flags": [
+        "Selection: top GK, 4 defenders, 3 midfielders, 3 forwards by caps among players with the team after 2000 (career totals; ties broken by the later career end). Arranged right to left on the pitch by usual role.",
+        "Counts as of December 2026 from the Wikipedia list: Manuel Neuer 128, Joshua Kimmich 118, Per Mertesacker 104, Antonio Rüdiger 86, Philipp Lahm 113, Lothar Matthäus 150, Bastian Schweinsteiger 121, Toni Kroos 114, Thomas Müller 131, Miroslav Klose 137, Lukas Podolski 130"
+      ],
+      "squad": [
+        {
+          "name": "Manuel Neuer",
+          "pos": "GK",
+          "role": "starter",
+          "apps": 128,
+          "years": "2009–2026"
+        },
+        {
+          "name": "Joshua Kimmich",
+          "pos": "RB",
+          "role": "starter",
+          "apps": 118,
+          "years": "2016–2026"
+        },
+        {
+          "name": "Per Mertesacker",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 104,
+          "years": "2004–2014"
+        },
+        {
+          "name": "Antonio Rüdiger",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 86,
+          "years": "2014–2026"
+        },
+        {
+          "name": "Philipp Lahm",
+          "pos": "LB",
+          "role": "starter",
+          "apps": 113,
+          "years": "2004–2014"
+        },
+        {
+          "name": "Lothar Matthäus",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 150,
+          "years": "1980–2000",
+          "rarity": 35.0,
+          "short": "Matthäus"
+        },
+        {
+          "name": "Bastian Schweinsteiger",
+          "pos": "DM",
+          "role": "starter",
+          "apps": 121,
+          "years": "2004–2016"
+        },
+        {
+          "name": "Toni Kroos",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 114,
+          "years": "2010–2024"
+        },
+        {
+          "name": "Thomas Müller",
+          "pos": "RW",
+          "role": "starter",
+          "apps": 131,
+          "years": "2010–2024"
+        },
+        {
+          "name": "Miroslav Klose",
+          "pos": "ST",
+          "role": "starter",
+          "apps": 137,
+          "years": "2001–2014"
+        },
+        {
+          "name": "Lukas Podolski",
+          "pos": "LW",
+          "role": "starter",
+          "apps": 130,
+          "years": "2004–2017",
+          "rarity": 35.0
+        }
+      ]
+    },
+    {
       "id": "2014-ucl-final-real-madrid",
       "date": "2014-05-24",
       "competition": "UEFA Champions League Final",
@@ -5722,6 +7793,417 @@
           "on": 79,
           "for": "Karim Benzema",
           "rarity": 25.0
+        }
+      ]
+    },
+    {
+      "id": "alltime-bra",
+      "kind": "all_time",
+      "competition": "All-time XI",
+      "team": "Brazil",
+      "basis": "Most caps · players since 2000",
+      "formation": "4-3-3",
+      "verification": {
+        "xi": "single_source"
+      },
+      "sources": [
+        "Wikipedia: https://en.wikipedia.org/wiki/List_of_Brazil_international_footballers"
+      ],
+      "flags": [
+        "Selection: top GK, 4 defenders, 3 midfielders, 3 forwards by caps among players with the team after 2000 (career totals; ties broken by the later career end). Arranged right to left on the pitch by usual role.",
+        "Counts as of December 2026 from the Wikipedia list: Dida 93, Cafu 143, Thiago Silva 113, Dani Alves 126, Roberto Carlos 127, Kaká 92, Gilberto Silva 93, Ronaldinho 97, Robinho 100, Ronaldo 99, Neymar 130"
+      ],
+      "squad": [
+        {
+          "name": "Dida",
+          "pos": "GK",
+          "role": "starter",
+          "apps": 93,
+          "years": "1995–2006"
+        },
+        {
+          "name": "Cafu",
+          "pos": "RB",
+          "role": "starter",
+          "apps": 143,
+          "years": "1990–2006"
+        },
+        {
+          "name": "Thiago Silva",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 113,
+          "years": "2008–2022",
+          "short": "Thiago Silva"
+        },
+        {
+          "name": "Dani Alves",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 126,
+          "years": "2006–2022"
+        },
+        {
+          "name": "Roberto Carlos",
+          "pos": "LB",
+          "role": "starter",
+          "apps": 127,
+          "years": "1992–2006",
+          "short": "Roberto Carlos"
+        },
+        {
+          "name": "Kaká",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 92,
+          "years": "2002–2016"
+        },
+        {
+          "name": "Gilberto Silva",
+          "pos": "DM",
+          "role": "starter",
+          "apps": 93,
+          "years": "2001–2010",
+          "short": "Gilberto"
+        },
+        {
+          "name": "Ronaldinho",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 97,
+          "years": "1999–2013"
+        },
+        {
+          "name": "Robinho",
+          "pos": "RW",
+          "role": "starter",
+          "apps": 100,
+          "years": "2003–2017",
+          "rarity": 25.0
+        },
+        {
+          "name": "Ronaldo",
+          "pos": "ST",
+          "role": "starter",
+          "apps": 99,
+          "years": "1994–2011"
+        },
+        {
+          "name": "Neymar",
+          "pos": "LW",
+          "role": "starter",
+          "apps": 130,
+          "years": "2010–2026"
+        }
+      ]
+    },
+    {
+      "id": "2018-wc-r16-belgium",
+      "date": "2018-07-02",
+      "competition": "FIFA World Cup Round of 16",
+      "team": "Belgium",
+      "opponent": "Japan",
+      "result": "3-2",
+      "formation": "3-4-3",
+      "verification": {
+        "xi": "verified",
+        "subs_used": "verified"
+      },
+      "sources": [
+        "FIFA Match report PDF: https://digitalhub.fifa.com/m/365ecc81a6bf6a33/original/ugv6xpyriwiy95zo8izr-pdf.pdf",
+        "ESPN line-ups (sub pairings): https://www.espn.com/soccer/lineups/_/gameId/498149",
+        "Wikipedia line-up table: https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_knockout_stage"
+      ],
+      "flags": [
+        "XI, positions and every substitution cross-checked: Wikipedia line-up table + FIFA Match report PDF + ESPN line-ups (sub pairings)",
+        "Repeated positions ordered right to left as in the Wikipedia table / official pitch diagram",
+        "Seed rarity for players new to puzzles derived from Wikipedia fame (sitelinks)",
+        "Both subs at 65'; pairings (Chadli for Carrasco, Fellaini for Mertens) from ESPN"
+      ],
+      "squad": [
+        {
+          "name": "Thibaut Courtois",
+          "pos": "GK",
+          "role": "starter"
+        },
+        {
+          "name": "Toby Alderweireld",
+          "pos": "CB",
+          "role": "starter"
+        },
+        {
+          "name": "Vincent Kompany",
+          "pos": "CB",
+          "role": "starter"
+        },
+        {
+          "name": "Jan Vertonghen",
+          "pos": "CB",
+          "role": "starter"
+        },
+        {
+          "name": "Thomas Meunier",
+          "pos": "RWB",
+          "role": "starter",
+          "rarity": 15.0
+        },
+        {
+          "name": "Kevin De Bruyne",
+          "pos": "CM",
+          "role": "starter"
+        },
+        {
+          "name": "Axel Witsel",
+          "pos": "CM",
+          "role": "starter"
+        },
+        {
+          "name": "Yannick Carrasco",
+          "pos": "LWB",
+          "role": "starter",
+          "off": 65,
+          "rarity": 15.0
+        },
+        {
+          "name": "Dries Mertens",
+          "pos": "RW",
+          "role": "starter",
+          "off": 65,
+          "rarity": 15.0
+        },
+        {
+          "name": "Romelu Lukaku",
+          "pos": "ST",
+          "role": "starter"
+        },
+        {
+          "name": "Eden Hazard",
+          "pos": "LW",
+          "role": "starter",
+          "rarity": 35.0
+        },
+        {
+          "name": "Marouane Fellaini",
+          "pos": "MF",
+          "role": "sub_used",
+          "on": 65,
+          "for": "Dries Mertens",
+          "rarity": 15.0
+        },
+        {
+          "name": "Nacer Chadli",
+          "pos": "MF",
+          "role": "sub_used",
+          "on": 65,
+          "for": "Yannick Carrasco",
+          "rarity": 9.0
+        }
+      ]
+    },
+    {
+      "id": "2019-ucl-final-liverpool",
+      "date": "2019-06-01",
+      "competition": "UEFA Champions League Final",
+      "team": "Liverpool",
+      "opponent": "Tottenham Hotspur",
+      "result": "2-0",
+      "formation": "4-3-3",
+      "verification": {
+        "xi": "verified",
+        "subs_used": "verified"
+      },
+      "sources": [
+        "UEFA Full Time Report PDF: https://www.uefa.com/newsfiles/UCL/2019/2025486_FR.pdf",
+        "Wikipedia line-up table: https://en.wikipedia.org/wiki/2019_UEFA_Champions_League_final"
+      ],
+      "flags": [
+        "XI, positions and every substitution cross-checked: Wikipedia line-up table + UEFA Full Time Report PDF",
+        "Repeated positions ordered right to left as in the Wikipedia table / official pitch diagram",
+        "Seed rarity for players new to puzzles derived from Wikipedia fame (sitelinks)"
+      ],
+      "squad": [
+        {
+          "name": "Alisson",
+          "pos": "GK",
+          "role": "starter"
+        },
+        {
+          "name": "Trent Alexander-Arnold",
+          "pos": "RB",
+          "role": "starter"
+        },
+        {
+          "name": "Joël Matip",
+          "pos": "CB",
+          "role": "starter"
+        },
+        {
+          "name": "Virgil van Dijk",
+          "pos": "CB",
+          "role": "starter"
+        },
+        {
+          "name": "Andy Robertson",
+          "pos": "LB",
+          "role": "starter",
+          "rarity": 15.0
+        },
+        {
+          "name": "Jordan Henderson",
+          "pos": "CM",
+          "role": "starter"
+        },
+        {
+          "name": "Fabinho",
+          "pos": "DM",
+          "role": "starter"
+        },
+        {
+          "name": "Georginio Wijnaldum",
+          "pos": "CM",
+          "role": "starter",
+          "off": 62
+        },
+        {
+          "name": "Mohamed Salah",
+          "pos": "RW",
+          "role": "starter",
+          "rarity": 35.0
+        },
+        {
+          "name": "Roberto Firmino",
+          "pos": "ST",
+          "role": "starter",
+          "off": 58,
+          "rarity": 25.0
+        },
+        {
+          "name": "Sadio Mané",
+          "pos": "LW",
+          "role": "starter",
+          "off": 90
+        },
+        {
+          "name": "Divock Origi",
+          "pos": "FW",
+          "role": "sub_used",
+          "on": 58,
+          "for": "Roberto Firmino"
+        },
+        {
+          "name": "James Milner",
+          "pos": "MF",
+          "role": "sub_used",
+          "on": 62,
+          "for": "Georginio Wijnaldum"
+        },
+        {
+          "name": "Joe Gomez",
+          "pos": "DF",
+          "role": "sub_used",
+          "on": 90,
+          "for": "Sadio Mané"
+        }
+      ]
+    },
+    {
+      "id": "alltime-ita",
+      "kind": "all_time",
+      "competition": "All-time XI",
+      "team": "Italy",
+      "basis": "Most caps · players since 2000",
+      "formation": "4-3-3",
+      "verification": {
+        "xi": "single_source"
+      },
+      "sources": [
+        "Wikipedia: https://en.wikipedia.org/wiki/List_of_Italy_international_footballers"
+      ],
+      "flags": [
+        "Selection: top GK, 4 defenders, 3 midfielders, 3 forwards by caps among players with the team after 2000 (career totals; ties broken by the later career end). Arranged right to left on the pitch by usual role.",
+        "Counts as of December 2026 from the Wikipedia list: Gianluigi Buffon 176, Fabio Cannavaro 136, Leonardo Bonucci 121, Giorgio Chiellini 117, Paolo Maldini 126, Daniele De Rossi 117, Andrea Pirlo 116, Demetrio Albertini 79, Francesco Totti 58, Ciro Immobile 57, Alessandro Del Piero 91"
+      ],
+      "squad": [
+        {
+          "name": "Gianluigi Buffon",
+          "pos": "GK",
+          "role": "starter",
+          "apps": 176,
+          "years": "1997–2018"
+        },
+        {
+          "name": "Fabio Cannavaro",
+          "pos": "RB",
+          "role": "starter",
+          "apps": 136,
+          "years": "1997–2010"
+        },
+        {
+          "name": "Leonardo Bonucci",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 121,
+          "years": "2010–2023",
+          "rarity": 25.0
+        },
+        {
+          "name": "Giorgio Chiellini",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 117,
+          "years": "2004–2022",
+          "rarity": 25.0
+        },
+        {
+          "name": "Paolo Maldini",
+          "pos": "LB",
+          "role": "starter",
+          "apps": 126,
+          "years": "1988–2002"
+        },
+        {
+          "name": "Daniele De Rossi",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 117,
+          "years": "2004–2017"
+        },
+        {
+          "name": "Andrea Pirlo",
+          "pos": "DM",
+          "role": "starter",
+          "apps": 116,
+          "years": "2002–2015"
+        },
+        {
+          "name": "Demetrio Albertini",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 79,
+          "years": "1991–2002",
+          "rarity": 15.0
+        },
+        {
+          "name": "Francesco Totti",
+          "pos": "RW",
+          "role": "starter",
+          "apps": 58,
+          "years": "1998–2006"
+        },
+        {
+          "name": "Ciro Immobile",
+          "pos": "ST",
+          "role": "starter",
+          "apps": 57,
+          "years": "2014–2023",
+          "rarity": 25.0
+        },
+        {
+          "name": "Alessandro Del Piero",
+          "pos": "LW",
+          "role": "starter",
+          "apps": 91,
+          "years": "1995–2008"
         }
       ]
     },
@@ -5875,6 +8357,105 @@
       ]
     },
     {
+      "id": "alltime-ned",
+      "kind": "all_time",
+      "competition": "All-time XI",
+      "team": "Netherlands",
+      "basis": "Most caps · players since 2000",
+      "formation": "4-3-3",
+      "verification": {
+        "xi": "single_source"
+      },
+      "sources": [
+        "Wikipedia: https://en.wikipedia.org/wiki/List_of_Netherlands_international_footballers"
+      ],
+      "flags": [
+        "Selection: top GK, 4 defenders, 3 midfielders, 3 forwards by caps among players with the team after 2000 (career totals; ties broken by the later career end). Arranged right to left on the pitch by usual role.",
+        "Counts as of December 2026 from the Wikipedia list: Edwin van der Sar 130, Daley Blind 110, Frank de Boer 112, Virgil van Dijk 107, Giovanni van Bronckhorst 106, Rafael van der Vaart 109, Georginio Wijnaldum 101, Wesley Sneijder 134, Dirk Kuyt 101, Robin van Persie 102, Memphis Depay 121",
+        "Some broad positions (GK/DF/MF/FW) filled from the players' known roles where the list gives none"
+      ],
+      "squad": [
+        {
+          "name": "Edwin van der Sar",
+          "pos": "GK",
+          "role": "starter",
+          "apps": 130,
+          "years": "1995–1995"
+        },
+        {
+          "name": "Daley Blind",
+          "pos": "RB",
+          "role": "starter",
+          "apps": 110,
+          "years": "1990–2013"
+        },
+        {
+          "name": "Frank de Boer",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 112,
+          "years": "1990–1990",
+          "rarity": 15.0
+        },
+        {
+          "name": "Virgil van Dijk",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 107,
+          "years": "1991–2015"
+        },
+        {
+          "name": "Giovanni van Bronckhorst",
+          "pos": "LB",
+          "role": "starter",
+          "apps": 106,
+          "years": "1996–1996"
+        },
+        {
+          "name": "Rafael van der Vaart",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 109,
+          "years": "2001–2001"
+        },
+        {
+          "name": "Georginio Wijnaldum",
+          "pos": "DM",
+          "role": "starter",
+          "apps": 101,
+          "years": "1990–2011"
+        },
+        {
+          "name": "Wesley Sneijder",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 134,
+          "years": "2003–2003"
+        },
+        {
+          "name": "Dirk Kuyt",
+          "pos": "RW",
+          "role": "starter",
+          "apps": 101,
+          "years": "2004–2004"
+        },
+        {
+          "name": "Robin van Persie",
+          "pos": "ST",
+          "role": "starter",
+          "apps": 102,
+          "years": "2005–2005"
+        },
+        {
+          "name": "Memphis Depay",
+          "pos": "LW",
+          "role": "starter",
+          "apps": 121,
+          "years": "1994–2013"
+        }
+      ]
+    },
+    {
       "id": "2026-wc-semi-england",
       "date": "2026-07-15",
       "competition": "FIFA World Cup Semi-final",
@@ -6004,6 +8585,228 @@
           "on": 90,
           "for": "Djed Spence",
           "rarity": 25.0
+        }
+      ]
+    },
+    {
+      "id": "alltime-arsenal",
+      "kind": "all_time",
+      "competition": "All-time XI",
+      "team": "Arsenal",
+      "basis": "Most appearances (all competitions) · players since 2000",
+      "formation": "4-3-3",
+      "verification": {
+        "xi": "single_source"
+      },
+      "sources": [
+        "Wikipedia: https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players",
+        "StatMuse Premier League appearances (cross-check of the ranking): https://www.statmuse.com/fc/ask/most-premier-league-appearances-for-arsenal-all-time"
+      ],
+      "flags": [
+        "Selection: top GK, 4 defenders, 3 midfielders, 3 forwards by apps among players with the team after 2000 (career totals; ties broken by the later career end). Arranged right to left on the pitch by usual role.",
+        "Counts as of December 2026 from the Wikipedia list: David Seaman 564, Lee Dixon 619, Tony Adams 669, Martin Keown 449, Nigel Winterburn 584, Ray Parlour 466, Patrick Vieira 406, Aaron Ramsey 369, Theo Walcott 397, Dennis Bergkamp 423, Thierry Henry 377"
+      ],
+      "squad": [
+        {
+          "name": "David Seaman",
+          "pos": "GK",
+          "role": "starter",
+          "apps": 564,
+          "years": "1990–2003",
+          "rarity": 15.0
+        },
+        {
+          "name": "Lee Dixon",
+          "pos": "RB",
+          "role": "starter",
+          "apps": 619,
+          "years": "1988–2002",
+          "rarity": 15.0
+        },
+        {
+          "name": "Tony Adams",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 669,
+          "years": "1983–2002",
+          "rarity": 15.0
+        },
+        {
+          "name": "Martin Keown",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 449,
+          "years": "1985–2004"
+        },
+        {
+          "name": "Nigel Winterburn",
+          "pos": "LB",
+          "role": "starter",
+          "apps": 584,
+          "years": "1987–2000",
+          "rarity": 10.0
+        },
+        {
+          "name": "Ray Parlour",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 466,
+          "years": "1992–2004",
+          "rarity": 15.0
+        },
+        {
+          "name": "Patrick Vieira",
+          "pos": "DM",
+          "role": "starter",
+          "apps": 406,
+          "years": "1996–2005"
+        },
+        {
+          "name": "Aaron Ramsey",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 369,
+          "years": "2008–2019"
+        },
+        {
+          "name": "Theo Walcott",
+          "pos": "RW",
+          "role": "starter",
+          "apps": 397,
+          "years": "2006–2018",
+          "rarity": 25.0
+        },
+        {
+          "name": "Dennis Bergkamp",
+          "pos": "ST",
+          "role": "starter",
+          "apps": 423,
+          "years": "1995–2006"
+        },
+        {
+          "name": "Thierry Henry",
+          "pos": "LW",
+          "role": "starter",
+          "apps": 377,
+          "years": "1999–2012"
+        }
+      ]
+    },
+    {
+      "id": "2024-ucl-final-real-madrid",
+      "date": "2024-06-01",
+      "competition": "UEFA Champions League Final",
+      "team": "Real Madrid",
+      "opponent": "Borussia Dortmund",
+      "result": "2-0",
+      "formation": "4-4-2 (diamond)",
+      "verification": {
+        "xi": "verified",
+        "subs_used": "verified"
+      },
+      "sources": [
+        "UEFA Full Time Report PDF: https://www.uefa.com/newsfiles/UCL/2024/2039970_FR.pdf",
+        "Wikipedia line-up table: https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final"
+      ],
+      "flags": [
+        "XI, positions and every substitution cross-checked: Wikipedia line-up table + UEFA Full Time Report PDF",
+        "Repeated positions ordered right to left as in the Wikipedia table / official pitch diagram",
+        "Seed rarity for players new to puzzles derived from Wikipedia fame (sitelinks)"
+      ],
+      "squad": [
+        {
+          "name": "Thibaut Courtois",
+          "pos": "GK",
+          "role": "starter"
+        },
+        {
+          "name": "Dani Carvajal",
+          "pos": "RB",
+          "role": "starter"
+        },
+        {
+          "name": "Antonio Rüdiger",
+          "pos": "CB",
+          "role": "starter"
+        },
+        {
+          "name": "Nacho",
+          "pos": "CB",
+          "role": "starter"
+        },
+        {
+          "name": "Ferland Mendy",
+          "pos": "LB",
+          "role": "starter",
+          "rarity": 15.0
+        },
+        {
+          "name": "Eduardo Camavinga",
+          "pos": "DM",
+          "role": "starter",
+          "rarity": 25.0
+        },
+        {
+          "name": "Federico Valverde",
+          "pos": "RM",
+          "role": "starter",
+          "rarity": 25.0
+        },
+        {
+          "name": "Toni Kroos",
+          "pos": "LM",
+          "role": "starter",
+          "off": 85
+        },
+        {
+          "name": "Jude Bellingham",
+          "pos": "CAM",
+          "role": "starter",
+          "off": 85
+        },
+        {
+          "name": "Rodrygo",
+          "pos": "ST",
+          "role": "starter",
+          "off": 90,
+          "rarity": 25.0
+        },
+        {
+          "name": "Vinícius Júnior",
+          "pos": "ST",
+          "role": "starter",
+          "off": 90
+        },
+        {
+          "name": "Luka Modrić",
+          "pos": "MF",
+          "role": "sub_used",
+          "on": 85,
+          "for": "Toni Kroos"
+        },
+        {
+          "name": "Joselu",
+          "pos": "FW",
+          "role": "sub_used",
+          "on": 85,
+          "for": "Jude Bellingham",
+          "rarity": 9.0
+        },
+        {
+          "name": "Éder Militão",
+          "pos": "DF",
+          "role": "sub_used",
+          "on": 90,
+          "for": "Rodrygo",
+          "rarity": 9.0
+        },
+        {
+          "name": "Lucas Vázquez",
+          "pos": "DF",
+          "role": "sub_used",
+          "on": 90,
+          "for": "Vinícius Júnior",
+          "rarity": 15.0
         }
       ]
     },
@@ -6147,6 +8950,334 @@
       ]
     },
     {
+      "id": "alltime-spurs",
+      "kind": "all_time",
+      "competition": "All-time XI",
+      "team": "Tottenham Hotspur",
+      "basis": "Most appearances (all competitions) · players since 2000",
+      "formation": "4-3-3",
+      "verification": {
+        "xi": "single_source"
+      },
+      "sources": [
+        "Wikipedia: https://en.wikipedia.org/wiki/List_of_Tottenham_Hotspur_F.C._players",
+        "StatMuse Premier League appearances (cross-check of the ranking): https://www.statmuse.com/fc/ask/most-premier-league-appearances-for-tottenham-hotspur-all-time"
+      ],
+      "flags": [
+        "Selection: top GK, 4 defenders, 3 midfielders, 3 forwards by apps among players with the team after 2000 (career totals; ties broken by the later career end). Arranged right to left on the pitch by usual role.",
+        "Counts as of December 2026 from the Wikipedia list: Hugo Lloris 447, Michael Dawson 324, Ledley King 318, Jan Vertonghen 315, Ben Davies 363, Christian Eriksen 304, Eric Dier 365, Dele Alli 269, Aaron Lennon 364, Harry Kane 435, Son Heung-min 454"
+      ],
+      "squad": [
+        {
+          "name": "Hugo Lloris",
+          "pos": "GK",
+          "role": "starter",
+          "apps": 447,
+          "years": "2012–2024"
+        },
+        {
+          "name": "Michael Dawson",
+          "pos": "RB",
+          "role": "starter",
+          "apps": 324,
+          "years": "2005–2014",
+          "rarity": 15.0
+        },
+        {
+          "name": "Ledley King",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 318,
+          "years": "1999–2012",
+          "rarity": 8.0
+        },
+        {
+          "name": "Jan Vertonghen",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 315,
+          "years": "2012–2020"
+        },
+        {
+          "name": "Ben Davies",
+          "pos": "LB",
+          "role": "starter",
+          "apps": 363,
+          "years": "2014–present"
+        },
+        {
+          "name": "Christian Eriksen",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 304,
+          "years": "2013–2020"
+        },
+        {
+          "name": "Eric Dier",
+          "pos": "DM",
+          "role": "starter",
+          "apps": 365,
+          "years": "2014–2024",
+          "rarity": 15.0
+        },
+        {
+          "name": "Dele Alli",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 269,
+          "years": "2015–2022"
+        },
+        {
+          "name": "Aaron Lennon",
+          "pos": "RW",
+          "role": "starter",
+          "apps": 364,
+          "years": "2005–2015",
+          "rarity": 15.0
+        },
+        {
+          "name": "Harry Kane",
+          "pos": "ST",
+          "role": "starter",
+          "apps": 435,
+          "years": "2011–2023"
+        },
+        {
+          "name": "Son Heung-min",
+          "pos": "LW",
+          "role": "starter",
+          "apps": 454,
+          "years": "2015–2025"
+        }
+      ]
+    },
+    {
+      "id": "2025-cwc-final-chelsea",
+      "date": "2025-07-13",
+      "competition": "FIFA Club World Cup Final",
+      "team": "Chelsea",
+      "opponent": "Paris Saint-Germain",
+      "result": "3-0",
+      "formation": "4-2-3-1",
+      "verification": {
+        "xi": "verified",
+        "subs_used": "verified"
+      },
+      "sources": [
+        "FIFA Match Report PDF: https://fdp.fifa.org/assetspublic/ce233/r10594/pdf/FullTimeMatchReport-English.pdf",
+        "Wikipedia line-up table: https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_final"
+      ],
+      "flags": [
+        "XI, positions and every substitution cross-checked: Wikipedia line-up table + FIFA Match Report PDF",
+        "Repeated positions ordered right to left as in the Wikipedia table / official pitch diagram",
+        "Seed rarity for players new to puzzles derived from Wikipedia fame (sitelinks)"
+      ],
+      "squad": [
+        {
+          "name": "Robert Sánchez",
+          "pos": "GK",
+          "role": "starter",
+          "rarity": 8.0
+        },
+        {
+          "name": "Malo Gusto",
+          "pos": "RB",
+          "role": "starter"
+        },
+        {
+          "name": "Trevoh Chalobah",
+          "pos": "CB",
+          "role": "starter",
+          "rarity": 8.0
+        },
+        {
+          "name": "Levi Colwill",
+          "pos": "CB",
+          "role": "starter",
+          "rarity": 8.0
+        },
+        {
+          "name": "Marc Cucurella",
+          "pos": "LB",
+          "role": "starter"
+        },
+        {
+          "name": "Reece James",
+          "pos": "DM",
+          "role": "starter",
+          "off": 77
+        },
+        {
+          "name": "Moisés Caicedo",
+          "pos": "DM",
+          "role": "starter",
+          "rarity": 15.0
+        },
+        {
+          "name": "Cole Palmer",
+          "pos": "RW",
+          "role": "starter",
+          "rarity": 25.0
+        },
+        {
+          "name": "Enzo Fernández",
+          "pos": "CAM",
+          "role": "starter",
+          "off": 61
+        },
+        {
+          "name": "Pedro Neto",
+          "pos": "LW",
+          "role": "starter",
+          "off": 77
+        },
+        {
+          "name": "João Pedro",
+          "pos": "ST",
+          "role": "starter",
+          "off": 67,
+          "rarity": 8.0,
+          "short": "João Pedro"
+        },
+        {
+          "name": "Andrey Santos",
+          "pos": "MF",
+          "role": "sub_used",
+          "on": 61,
+          "for": "Enzo Fernández",
+          "rarity": 4.8,
+          "short": "Andrey Santos"
+        },
+        {
+          "name": "Liam Delap",
+          "pos": "FW",
+          "role": "sub_used",
+          "on": 67,
+          "for": "João Pedro",
+          "rarity": 4.8
+        },
+        {
+          "name": "Kiernan Dewsbury-Hall",
+          "pos": "MF",
+          "role": "sub_used",
+          "on": 77,
+          "for": "Reece James",
+          "rarity": 2.4,
+          "short": "Dewsbury-Hall"
+        },
+        {
+          "name": "Christopher Nkunku",
+          "pos": "FW",
+          "role": "sub_used",
+          "on": 77,
+          "for": "Pedro Neto",
+          "rarity": 9.0
+        }
+      ]
+    },
+    {
+      "id": "alltime-mancity",
+      "kind": "all_time",
+      "competition": "All-time XI",
+      "team": "Manchester City",
+      "basis": "Most league appearances · players since 2000",
+      "formation": "4-3-3",
+      "verification": {
+        "xi": "single_source"
+      },
+      "sources": [
+        "Wikipedia: https://en.wikipedia.org/wiki/List_of_Manchester_City_F.C._players",
+        "StatMuse Premier League appearances (cross-check of the ranking): https://www.statmuse.com/fc/ask/most-premier-league-appearances-for-manchester-city-all-time"
+      ],
+      "flags": [
+        "Selection: top GK, 4 defenders, 3 midfielders, 3 forwards by apps among players with the team after 2000 (career totals; ties broken by the later career end). Arranged right to left on the pitch by usual role.",
+        "Counts as of December 2026 from the Wikipedia list: Ederson 276, Pablo Zabaleta 230, Richard Dunne 296, Vincent Kompany 265, Kyle Walker 212, Kevin De Bruyne 285, Bernardo Silva 304, David Silva 309, Raheem Sterling 225, Sergio Agüero 275, Shaun Goater 187"
+      ],
+      "squad": [
+        {
+          "name": "Ederson",
+          "pos": "GK",
+          "role": "starter",
+          "apps": 276,
+          "years": "2017–2025"
+        },
+        {
+          "name": "Pablo Zabaleta",
+          "pos": "RB",
+          "role": "starter",
+          "apps": 230,
+          "years": "2008–2017"
+        },
+        {
+          "name": "Richard Dunne",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 296,
+          "years": "2000–2009",
+          "rarity": 8.0
+        },
+        {
+          "name": "Vincent Kompany",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 265,
+          "years": "2008–2019"
+        },
+        {
+          "name": "Kyle Walker",
+          "pos": "LB",
+          "role": "starter",
+          "apps": 212,
+          "years": "2017–2025"
+        },
+        {
+          "name": "Kevin De Bruyne",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 285,
+          "years": "2015–2025"
+        },
+        {
+          "name": "Bernardo Silva",
+          "pos": "DM",
+          "role": "starter",
+          "apps": 304,
+          "years": "2017–2026",
+          "short": "Bernardo"
+        },
+        {
+          "name": "David Silva",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 309,
+          "years": "2010–2020",
+          "short": "D. Silva"
+        },
+        {
+          "name": "Raheem Sterling",
+          "pos": "RW",
+          "role": "starter",
+          "apps": 225,
+          "years": "2015–2022"
+        },
+        {
+          "name": "Sergio Agüero",
+          "pos": "ST",
+          "role": "starter",
+          "apps": 275,
+          "years": "2011–2021"
+        },
+        {
+          "name": "Shaun Goater",
+          "pos": "LW",
+          "role": "starter",
+          "apps": 187,
+          "years": "1998–2003",
+          "rarity": 8.0
+        }
+      ]
+    },
+    {
       "id": "2026-wc-qf-france",
       "date": "2026-07-09",
       "competition": "FIFA World Cup Quarter-final",
@@ -6267,6 +9398,412 @@
           "on": 87,
           "for": "Jules Koundé",
           "rarity": 4.0
+        }
+      ]
+    },
+    {
+      "id": "alltime-arg",
+      "kind": "all_time",
+      "competition": "All-time XI",
+      "team": "Argentina",
+      "basis": "Most caps · players since 2000",
+      "formation": "4-3-3",
+      "verification": {
+        "xi": "single_source"
+      },
+      "sources": [
+        "Wikipedia: https://en.wikipedia.org/wiki/List_of_Argentina_international_footballers"
+      ],
+      "flags": [
+        "Selection: top GK, 4 defenders, 3 midfielders, 3 forwards by caps among players with the team after 2000 (career totals; ties broken by the later career end). Arranged right to left on the pitch by usual role.",
+        "Counts as of December 2026 from the Wikipedia list: Sergio Romero 96, Javier Zanetti 143, Roberto Ayala 115, Nicolás Otamendi 140, Nicolás Tagliafico 85, Rodrigo De Paul 95, Javier Mascherano 147, Diego Simeone 106, Lionel Messi 208, Sergio Agüero 101, Ángel Di María 145",
+        "Some broad positions (GK/DF/MF/FW) filled from the players' known roles where the list gives none"
+      ],
+      "squad": [
+        {
+          "name": "Sergio Romero",
+          "pos": "GK",
+          "role": "starter",
+          "apps": 96,
+          "years": "2009–2018",
+          "rarity": 25.0,
+          "short": "Romero"
+        },
+        {
+          "name": "Javier Zanetti",
+          "pos": "RB",
+          "role": "starter",
+          "apps": 143,
+          "years": "1994–2011"
+        },
+        {
+          "name": "Roberto Ayala",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 115,
+          "years": "1994–2007",
+          "rarity": 15.0
+        },
+        {
+          "name": "Nicolás Otamendi",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 140,
+          "years": "2009–2026"
+        },
+        {
+          "name": "Nicolás Tagliafico",
+          "pos": "LB",
+          "role": "starter",
+          "apps": 85,
+          "years": "2017–2026"
+        },
+        {
+          "name": "Rodrigo De Paul",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 95,
+          "years": "2018–2026",
+          "short": "De Paul"
+        },
+        {
+          "name": "Javier Mascherano",
+          "pos": "DM",
+          "role": "starter",
+          "apps": 147,
+          "years": "2003–2018"
+        },
+        {
+          "name": "Diego Simeone",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 106,
+          "years": "1988–2002",
+          "rarity": 25.0,
+          "short": "Simeone"
+        },
+        {
+          "name": "Lionel Messi",
+          "pos": "RW",
+          "role": "starter",
+          "apps": 208,
+          "years": "2005–2026"
+        },
+        {
+          "name": "Sergio Agüero",
+          "pos": "ST",
+          "role": "starter",
+          "apps": 101,
+          "years": "2006–2021"
+        },
+        {
+          "name": "Ángel Di María",
+          "pos": "LW",
+          "role": "starter",
+          "apps": 145,
+          "years": "2008–2024",
+          "short": "Di María"
+        }
+      ]
+    },
+    {
+      "id": "2013-ucl-final-dortmund",
+      "date": "2013-05-25",
+      "competition": "UEFA Champions League Final",
+      "team": "Borussia Dortmund",
+      "opponent": "Bayern Munich",
+      "result": "lost 1-2",
+      "formation": "4-2-3-1",
+      "verification": {
+        "xi": "verified",
+        "subs_used": "verified"
+      },
+      "sources": [
+        "UEFA Full-time report PDF: https://www.uefa.com/newsfiles/UCL/2013/2009612_FR.pdf",
+        "Wikipedia line-up table: https://en.wikipedia.org/wiki/2013_UEFA_Champions_League_final"
+      ],
+      "flags": [
+        "XI, positions and every substitution cross-checked: Wikipedia line-up table + UEFA Full-time report PDF",
+        "Repeated positions ordered right to left as in the Wikipedia table / official pitch diagram",
+        "Seed rarity for players new to puzzles derived from Wikipedia fame (sitelinks)"
+      ],
+      "squad": [
+        {
+          "name": "Roman Weidenfeller",
+          "pos": "GK",
+          "role": "starter"
+        },
+        {
+          "name": "Łukasz Piszczek",
+          "pos": "RB",
+          "role": "starter"
+        },
+        {
+          "name": "Neven Subotić",
+          "pos": "CB",
+          "role": "starter"
+        },
+        {
+          "name": "Mats Hummels",
+          "pos": "CB",
+          "role": "starter"
+        },
+        {
+          "name": "Marcel Schmelzer",
+          "pos": "LB",
+          "role": "starter"
+        },
+        {
+          "name": "Sven Bender",
+          "pos": "DM",
+          "role": "starter",
+          "off": 90
+        },
+        {
+          "name": "İlkay Gündoğan",
+          "pos": "DM",
+          "role": "starter"
+        },
+        {
+          "name": "Jakub Błaszczykowski",
+          "pos": "RW",
+          "role": "starter",
+          "off": 90
+        },
+        {
+          "name": "Marco Reus",
+          "pos": "CAM",
+          "role": "starter",
+          "rarity": 25.0
+        },
+        {
+          "name": "Kevin Großkreutz",
+          "pos": "LW",
+          "role": "starter"
+        },
+        {
+          "name": "Robert Lewandowski",
+          "pos": "ST",
+          "role": "starter"
+        },
+        {
+          "name": "Nuri Şahin",
+          "pos": "MF",
+          "role": "sub_used",
+          "on": 90,
+          "for": "Sven Bender",
+          "rarity": 9.0
+        },
+        {
+          "name": "Julian Schieber",
+          "pos": "FW",
+          "role": "sub_used",
+          "on": 90,
+          "for": "Jakub Błaszczykowski",
+          "rarity": 4.8
+        }
+      ]
+    },
+    {
+      "id": "2023-fa-cup-final-man-city",
+      "date": "2023-06-03",
+      "competition": "FA Cup Final",
+      "team": "Manchester City",
+      "opponent": "Manchester United",
+      "result": "2-1",
+      "formation": "3-2-4-1",
+      "verification": {
+        "xi": "verified",
+        "subs_used": "verified"
+      },
+      "sources": [
+        "ESPN line-ups: https://www.espn.com/soccer/lineups/_/gameId/668583",
+        "Wikipedia line-up table: https://en.wikipedia.org/wiki/2023_FA_Cup_final"
+      ],
+      "flags": [
+        "XI, positions and every substitution cross-checked: Wikipedia line-up table + ESPN line-ups",
+        "Repeated positions ordered right to left as in the Wikipedia table / official pitch diagram",
+        "Seed rarity for players new to puzzles derived from Wikipedia fame (sitelinks)",
+        "Foden on for De Bruyne at 76' (Wikipedia); ESPN shows 77'"
+      ],
+      "squad": [
+        {
+          "name": "Stefan Ortega",
+          "pos": "GK",
+          "role": "starter",
+          "rarity": 8.0
+        },
+        {
+          "name": "Kyle Walker",
+          "pos": "CB",
+          "role": "starter",
+          "off": 90
+        },
+        {
+          "name": "Rúben Dias",
+          "pos": "CB",
+          "role": "starter"
+        },
+        {
+          "name": "Manuel Akanji",
+          "pos": "CB",
+          "role": "starter"
+        },
+        {
+          "name": "John Stones",
+          "pos": "DM",
+          "role": "starter"
+        },
+        {
+          "name": "Rodri",
+          "pos": "DM",
+          "role": "starter"
+        },
+        {
+          "name": "Bernardo Silva",
+          "pos": "RW",
+          "role": "starter"
+        },
+        {
+          "name": "Kevin De Bruyne",
+          "pos": "AM",
+          "role": "starter",
+          "off": 76
+        },
+        {
+          "name": "İlkay Gündoğan",
+          "pos": "AM",
+          "role": "starter"
+        },
+        {
+          "name": "Jack Grealish",
+          "pos": "LW",
+          "role": "starter",
+          "off": 89
+        },
+        {
+          "name": "Erling Haaland",
+          "pos": "ST",
+          "role": "starter"
+        },
+        {
+          "name": "Phil Foden",
+          "pos": "MF",
+          "role": "sub_used",
+          "on": 76,
+          "for": "Kevin De Bruyne"
+        },
+        {
+          "name": "Nathan Aké",
+          "pos": "DF",
+          "role": "sub_used",
+          "on": 89,
+          "for": "Jack Grealish"
+        },
+        {
+          "name": "Aymeric Laporte",
+          "pos": "DF",
+          "role": "sub_used",
+          "on": 90,
+          "for": "Kyle Walker"
+        }
+      ]
+    },
+    {
+      "id": "alltime-esp",
+      "kind": "all_time",
+      "competition": "All-time XI",
+      "team": "Spain",
+      "basis": "Most caps · players since 2000",
+      "formation": "4-3-3",
+      "verification": {
+        "xi": "single_source"
+      },
+      "sources": [
+        "Wikipedia: https://en.wikipedia.org/wiki/List_of_Spain_men's_international_footballers"
+      ],
+      "flags": [
+        "Selection: top GK, 4 defenders, 3 midfielders, 3 forwards by caps among players with the team after 2000 (career totals; ties broken by the later career end). Arranged right to left on the pitch by usual role.",
+        "Counts as of December 2026 from the Wikipedia list: Iker Casillas 167, Sergio Ramos 180, Gerard Piqué 102, Carles Puyol 100, Jordi Alba 93, Xavi 133, Sergio Busquets 143, Andrés Iniesta 131, Raúl 102, Fernando Torres 110, David Villa 98",
+        "Some broad positions (GK/DF/MF/FW) filled from the players' known roles where the list gives none"
+      ],
+      "squad": [
+        {
+          "name": "Iker Casillas",
+          "pos": "GK",
+          "role": "starter",
+          "apps": 167,
+          "years": "2000–2016"
+        },
+        {
+          "name": "Sergio Ramos",
+          "pos": "RB",
+          "role": "starter",
+          "apps": 180,
+          "years": "2005–2021"
+        },
+        {
+          "name": "Gerard Piqué",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 102,
+          "years": "2009–2018"
+        },
+        {
+          "name": "Carles Puyol",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 100,
+          "years": "2000–2013"
+        },
+        {
+          "name": "Jordi Alba",
+          "pos": "LB",
+          "role": "starter",
+          "apps": 93,
+          "years": "2011–2023"
+        },
+        {
+          "name": "Xavi",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 133,
+          "years": "2000–2014"
+        },
+        {
+          "name": "Sergio Busquets",
+          "pos": "DM",
+          "role": "starter",
+          "apps": 143,
+          "years": "2009–2022"
+        },
+        {
+          "name": "Andrés Iniesta",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 131,
+          "years": "2006–2018"
+        },
+        {
+          "name": "Raúl",
+          "pos": "RW",
+          "role": "starter",
+          "apps": 102,
+          "years": "1996–2006"
+        },
+        {
+          "name": "Fernando Torres",
+          "pos": "ST",
+          "role": "starter",
+          "apps": 110,
+          "years": "2003–2014"
+        },
+        {
+          "name": "David Villa",
+          "pos": "LW",
+          "role": "starter",
+          "apps": 98,
+          "years": "2005–2017"
         }
       ]
     },
@@ -6407,6 +9944,110 @@
       ]
     },
     {
+      "id": "alltime-psg",
+      "kind": "all_time",
+      "competition": "All-time XI",
+      "team": "Paris Saint-Germain",
+      "basis": "Most appearances (all competitions) · players since 2000",
+      "formation": "4-3-3",
+      "verification": {
+        "xi": "single_source"
+      },
+      "sources": [
+        "Wikipedia: https://en.wikipedia.org/wiki/List_of_Paris_Saint-Germain_FC_players"
+      ],
+      "flags": [
+        "Selection: top GK, 4 defenders, 3 midfielders, 3 forwards by apps among players with the team after 2000 (career totals; ties broken by the later career end). Arranged right to left on the pitch by usual role.",
+        "Counts as of December 2026 from the Wikipedia list: Bernard Lama 318, Francis Llacer 248, Marquinhos 523, Thiago Silva 315, Sylvain Armand 380, Ángel Di María 295, Marco Verratti 416, Blaise Matuidi 295, Pauleta 211, Edinson Cavani 301, Kylian Mbappé 308"
+      ],
+      "squad": [
+        {
+          "name": "Bernard Lama",
+          "pos": "GK",
+          "role": "starter",
+          "apps": 318,
+          "years": "1992–2000",
+          "rarity": 8.0
+        },
+        {
+          "name": "Francis Llacer",
+          "pos": "RB",
+          "role": "starter",
+          "apps": 248,
+          "years": "1989–2003",
+          "rarity": 3.0
+        },
+        {
+          "name": "Marquinhos",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 523,
+          "years": "2013–present"
+        },
+        {
+          "name": "Thiago Silva",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 315,
+          "years": "2012–2020",
+          "short": "Thiago Silva"
+        },
+        {
+          "name": "Sylvain Armand",
+          "pos": "LB",
+          "role": "starter",
+          "apps": 380,
+          "years": "2004–2013",
+          "rarity": 4.0
+        },
+        {
+          "name": "Ángel Di María",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 295,
+          "years": "2015–2022",
+          "short": "Di María"
+        },
+        {
+          "name": "Marco Verratti",
+          "pos": "DM",
+          "role": "starter",
+          "apps": 416,
+          "years": "2012–2023",
+          "rarity": 25.0
+        },
+        {
+          "name": "Blaise Matuidi",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 295,
+          "years": "2011–2017"
+        },
+        {
+          "name": "Pauleta",
+          "pos": "RW",
+          "role": "starter",
+          "apps": 211,
+          "years": "2003–2008"
+        },
+        {
+          "name": "Edinson Cavani",
+          "pos": "ST",
+          "role": "starter",
+          "apps": 301,
+          "years": "2013–2020",
+          "rarity": 35.0
+        },
+        {
+          "name": "Kylian Mbappé",
+          "pos": "LW",
+          "role": "starter",
+          "apps": 308,
+          "years": "2017–2024"
+        }
+      ]
+    },
+    {
       "id": "2026-wc-r16-portugal",
       "date": "2026-07-06",
       "competition": "FIFA World Cup Round of 16",
@@ -6537,6 +10178,447 @@
           "aliases": [
             "bernardo"
           ]
+        }
+      ]
+    },
+    {
+      "id": "alltime-realmadrid",
+      "kind": "all_time",
+      "competition": "All-time XI",
+      "team": "Real Madrid",
+      "basis": "Most appearances (all competitions) · players since 2000",
+      "formation": "4-3-3",
+      "verification": {
+        "xi": "single_source"
+      },
+      "sources": [
+        "Wikipedia: https://en.wikipedia.org/wiki/List_of_Real_Madrid_CF_players"
+      ],
+      "flags": [
+        "Selection: top GK, 4 defenders, 3 midfielders, 3 forwards by apps among players with the team after 2000 (career totals; ties broken by the later career end). Arranged right to left on the pitch by usual role.",
+        "Counts as of December 2026 from the Wikipedia list: Iker Casillas 725, Sergio Ramos 671, Fernando Hierro 602, Manolo Sanchís 710, Marcelo 546, Luka Modrić 597, Toni Kroos 465, Guti 542, Cristiano Ronaldo 438, Raúl 741, Karim Benzema 648"
+      ],
+      "squad": [
+        {
+          "name": "Iker Casillas",
+          "pos": "GK",
+          "role": "starter",
+          "apps": 725,
+          "years": "1999–2015"
+        },
+        {
+          "name": "Sergio Ramos",
+          "pos": "RB",
+          "role": "starter",
+          "apps": 671,
+          "years": "2005–2021"
+        },
+        {
+          "name": "Fernando Hierro",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 602,
+          "years": "1989–2003"
+        },
+        {
+          "name": "Manuel Sanchís Hontiyuelo",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 710,
+          "years": "1993–2001",
+          "rarity": 8.0,
+          "short": "Sanchís"
+        },
+        {
+          "name": "Marcelo",
+          "pos": "LB",
+          "role": "starter",
+          "apps": 546,
+          "years": "2006–2022"
+        },
+        {
+          "name": "Luka Modrić",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 597,
+          "years": "2012–2025"
+        },
+        {
+          "name": "Toni Kroos",
+          "pos": "DM",
+          "role": "starter",
+          "apps": 465,
+          "years": "2014–2024"
+        },
+        {
+          "name": "Guti",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 542,
+          "years": "1995–2010",
+          "rarity": 15.0,
+          "short": "Guti"
+        },
+        {
+          "name": "Cristiano Ronaldo",
+          "pos": "RW",
+          "role": "starter",
+          "apps": 438,
+          "years": "2009–2018",
+          "short": "Ronaldo"
+        },
+        {
+          "name": "Raúl",
+          "pos": "ST",
+          "role": "starter",
+          "apps": 741,
+          "years": "1994–2010"
+        },
+        {
+          "name": "Karim Benzema",
+          "pos": "LW",
+          "role": "starter",
+          "apps": 648,
+          "years": "2009–2023"
+        }
+      ]
+    },
+    {
+      "id": "2024-euro-semi-england",
+      "date": "2024-07-10",
+      "competition": "UEFA Euro 2024 Semi-final",
+      "team": "England",
+      "opponent": "Netherlands",
+      "result": "2-1",
+      "formation": "3-4-2-1",
+      "verification": {
+        "xi": "verified",
+        "subs_used": "verified"
+      },
+      "sources": [
+        "UEFA Full Time Report PDF: https://www.uefa.com/newsfiles/EURO/2024/2036210_FR.pdf",
+        "Wikipedia line-up table: https://en.wikipedia.org/wiki/UEFA_Euro_2024_knockout_stage"
+      ],
+      "flags": [
+        "XI, positions and every substitution cross-checked: Wikipedia line-up table + UEFA Full Time Report PDF",
+        "Repeated positions ordered right to left as in the Wikipedia table / official pitch diagram",
+        "Seed rarity for players new to puzzles derived from Wikipedia fame (sitelinks)"
+      ],
+      "squad": [
+        {
+          "name": "Jordan Pickford",
+          "pos": "GK",
+          "role": "starter"
+        },
+        {
+          "name": "Kyle Walker",
+          "pos": "CB",
+          "role": "starter"
+        },
+        {
+          "name": "John Stones",
+          "pos": "CB",
+          "role": "starter"
+        },
+        {
+          "name": "Marc Guéhi",
+          "pos": "CB",
+          "role": "starter"
+        },
+        {
+          "name": "Bukayo Saka",
+          "pos": "RWB",
+          "role": "starter",
+          "off": 90,
+          "rarity": 25.0
+        },
+        {
+          "name": "Kobbie Mainoo",
+          "pos": "CM",
+          "role": "starter",
+          "off": 90,
+          "rarity": 15.0
+        },
+        {
+          "name": "Declan Rice",
+          "pos": "CM",
+          "role": "starter"
+        },
+        {
+          "name": "Kieran Trippier",
+          "pos": "LWB",
+          "role": "starter",
+          "off": 46
+        },
+        {
+          "name": "Phil Foden",
+          "pos": "AM",
+          "role": "starter",
+          "off": 81
+        },
+        {
+          "name": "Jude Bellingham",
+          "pos": "AM",
+          "role": "starter"
+        },
+        {
+          "name": "Harry Kane",
+          "pos": "ST",
+          "role": "starter",
+          "off": 81
+        },
+        {
+          "name": "Luke Shaw",
+          "pos": "DF",
+          "role": "sub_used",
+          "on": 46,
+          "for": "Kieran Trippier",
+          "rarity": 15.0
+        },
+        {
+          "name": "Cole Palmer",
+          "pos": "MF",
+          "role": "sub_used",
+          "on": 81,
+          "for": "Phil Foden",
+          "rarity": 15.0
+        },
+        {
+          "name": "Ollie Watkins",
+          "pos": "FW",
+          "role": "sub_used",
+          "on": 81,
+          "for": "Harry Kane",
+          "rarity": 9.0
+        },
+        {
+          "name": "Ezri Konsa",
+          "pos": "DF",
+          "role": "sub_used",
+          "on": 90,
+          "for": "Bukayo Saka"
+        },
+        {
+          "name": "Conor Gallagher",
+          "pos": "MF",
+          "role": "sub_used",
+          "on": 90,
+          "for": "Kobbie Mainoo",
+          "rarity": 4.8
+        }
+      ]
+    },
+    {
+      "id": "2017-ucl-r16-barcelona",
+      "date": "2017-03-08",
+      "competition": "UEFA Champions League Round of 16",
+      "team": "Barcelona",
+      "opponent": "Paris Saint-Germain",
+      "result": "6-1 (lost first leg 0-4)",
+      "formation": "3-4-3 (diamond)",
+      "verification": {
+        "xi": "verified",
+        "subs_used": "verified"
+      },
+      "sources": [
+        "UEFA Full Time Report PDF: https://www.uefa.com/newsfiles/UCL/2017/2019621_FR.pdf",
+        "Wikipedia line-up table: https://en.wikipedia.org/wiki/FC_Barcelona_6–1_Paris_Saint-Germain_FC"
+      ],
+      "flags": [
+        "XI, positions and every substitution cross-checked: Wikipedia line-up table + UEFA Full Time Report PDF",
+        "Repeated positions ordered right to left as in the Wikipedia table / official pitch diagram",
+        "Seed rarity for players new to puzzles derived from Wikipedia fame (sitelinks)"
+      ],
+      "squad": [
+        {
+          "name": "Marc-André ter Stegen",
+          "pos": "GK",
+          "role": "starter"
+        },
+        {
+          "name": "Javier Mascherano",
+          "pos": "CB",
+          "role": "starter"
+        },
+        {
+          "name": "Gerard Piqué",
+          "pos": "CB",
+          "role": "starter"
+        },
+        {
+          "name": "Samuel Umtiti",
+          "pos": "CB",
+          "role": "starter"
+        },
+        {
+          "name": "Sergio Busquets",
+          "pos": "DM",
+          "role": "starter"
+        },
+        {
+          "name": "Ivan Rakitić",
+          "pos": "RM",
+          "role": "starter",
+          "off": 84
+        },
+        {
+          "name": "Andrés Iniesta",
+          "pos": "LM",
+          "role": "starter",
+          "off": 65
+        },
+        {
+          "name": "Lionel Messi",
+          "pos": "CAM",
+          "role": "starter"
+        },
+        {
+          "name": "Rafinha",
+          "pos": "RW",
+          "role": "starter",
+          "off": 76,
+          "rarity": 15.0
+        },
+        {
+          "name": "Luis Suárez",
+          "pos": "ST",
+          "role": "starter"
+        },
+        {
+          "name": "Neymar",
+          "pos": "LW",
+          "role": "starter"
+        },
+        {
+          "name": "Arda Turan",
+          "pos": "MF",
+          "role": "sub_used",
+          "on": 65,
+          "for": "Andrés Iniesta",
+          "rarity": 15.0,
+          "short": "Arda"
+        },
+        {
+          "name": "Sergi Roberto",
+          "pos": "DF",
+          "role": "sub_used",
+          "on": 76,
+          "for": "Rafinha",
+          "rarity": 9.0,
+          "short": "Sergi Roberto"
+        },
+        {
+          "name": "André Gomes",
+          "pos": "MF",
+          "role": "sub_used",
+          "on": 84,
+          "for": "Ivan Rakitić",
+          "rarity": 9.0,
+          "short": "André Gomes"
+        }
+      ]
+    },
+    {
+      "id": "alltime-manutd",
+      "kind": "all_time",
+      "competition": "All-time XI",
+      "team": "Manchester United",
+      "basis": "Most appearances (all competitions) · players since 2000",
+      "formation": "4-3-3",
+      "verification": {
+        "xi": "single_source"
+      },
+      "sources": [
+        "Wikipedia: https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players_(100+_appearances)",
+        "StatMuse Premier League appearances (cross-check of the ranking): https://www.statmuse.com/fc/ask/most-premier-league-appearances-for-manchester-united-all-time"
+      ],
+      "flags": [
+        "Selection: top GK, 4 defenders, 3 midfielders, 3 forwards by apps among players with the team after 2000 (career totals; ties broken by the later career end). Arranged right to left on the pitch by usual role.",
+        "Counts as of December 2026 from the Wikipedia list: David de Gea 545, Gary Neville 602, Rio Ferdinand 455, John O'Shea 393, Denis Irwin 529, Paul Scholes 718, Roy Keane 480, Ryan Giggs 963, Ole Gunnar Solskjær 366, Wayne Rooney 559, Marcus Rashford 433",
+        "Some broad positions (GK/DF/MF/FW) filled from the players' known roles where the list gives none"
+      ],
+      "squad": [
+        {
+          "name": "David de Gea",
+          "pos": "GK",
+          "role": "starter",
+          "apps": 545,
+          "years": "2011–2023"
+        },
+        {
+          "name": "Gary Neville",
+          "pos": "RB",
+          "role": "starter",
+          "apps": 602,
+          "years": "1992–2011",
+          "rarity": 25.0,
+          "short": "G. Neville"
+        },
+        {
+          "name": "Rio Ferdinand",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 455,
+          "years": "2002–2014"
+        },
+        {
+          "name": "John O'Shea",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 393,
+          "years": "1999–2011"
+        },
+        {
+          "name": "Denis Irwin",
+          "pos": "LB",
+          "role": "starter",
+          "apps": 529,
+          "years": "1990–2002",
+          "rarity": 8.0
+        },
+        {
+          "name": "Paul Scholes",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 718,
+          "years": "1994–2013"
+        },
+        {
+          "name": "Roy Keane",
+          "pos": "DM",
+          "role": "starter",
+          "apps": 480,
+          "years": "1993–2005",
+          "rarity": 25.0
+        },
+        {
+          "name": "Ryan Giggs",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 963,
+          "years": "1991–2014"
+        },
+        {
+          "name": "Ole Gunnar Solskjær",
+          "pos": "RW",
+          "role": "starter",
+          "apps": 366,
+          "years": "1996–2007",
+          "rarity": 25.0
+        },
+        {
+          "name": "Wayne Rooney",
+          "pos": "ST",
+          "role": "starter",
+          "apps": 559,
+          "years": "2004–2017"
+        },
+        {
+          "name": "Marcus Rashford",
+          "pos": "LW",
+          "role": "starter",
+          "apps": 433,
+          "years": "2016–present"
         }
       ]
     },
@@ -6678,6 +10760,316 @@
           "on": 113,
           "for": "Cody Gakpo",
           "rarity": 6.0
+        }
+      ]
+    },
+    {
+      "id": "alltime-dortmund",
+      "kind": "all_time",
+      "competition": "All-time XI",
+      "team": "Borussia Dortmund",
+      "basis": "Most appearances (all competitions) · players since 2000",
+      "formation": "4-3-3",
+      "verification": {
+        "xi": "single_source"
+      },
+      "sources": [
+        "Wikipedia: https://en.wikipedia.org/wiki/List_of_Borussia_Dortmund_players"
+      ],
+      "flags": [
+        "Selection: top GK, 4 defenders, 3 midfielders, 3 forwards by apps among players with the team after 2000 (career totals; ties broken by the later career end). Arranged right to left on the pitch by usual role.",
+        "Counts as of December 2026 from the Wikipedia list: Roman Weidenfeller 453, Łukasz Piszczek 382, Mats Hummels 508, Dedé 398, Marcel Schmelzer 367, Lars Ricken 407, Stefan Reuter 421, Marco Reus 429, Jakub Błaszczykowski 253, Robert Lewandowski 187, Pierre-Emerick Aubameyang 213",
+        "Wikipedia lists Jürgen Kohler as FW; he was a centre-back, so he counts as a defender (not in the XI either way)"
+      ],
+      "squad": [
+        {
+          "name": "Roman Weidenfeller",
+          "pos": "GK",
+          "role": "starter",
+          "apps": 453,
+          "years": "2002–2018"
+        },
+        {
+          "name": "Łukasz Piszczek",
+          "pos": "RB",
+          "role": "starter",
+          "apps": 382,
+          "years": "2010–2021"
+        },
+        {
+          "name": "Mats Hummels",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 508,
+          "years": "2008–2024"
+        },
+        {
+          "name": "Dedé",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 398,
+          "years": "1998–2011",
+          "rarity": 6.0
+        },
+        {
+          "name": "Marcel Schmelzer",
+          "pos": "LB",
+          "role": "starter",
+          "apps": 367,
+          "years": "2008–2022"
+        },
+        {
+          "name": "Lars Ricken",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 407,
+          "years": "1993–2008",
+          "rarity": 6.0
+        },
+        {
+          "name": "Stefan Reuter",
+          "pos": "DM",
+          "role": "starter",
+          "apps": 421,
+          "years": "1992–2004",
+          "rarity": 8.0
+        },
+        {
+          "name": "Marco Reus",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 429,
+          "years": "2012–2024"
+        },
+        {
+          "name": "Jakub Błaszczykowski",
+          "pos": "RW",
+          "role": "starter",
+          "apps": 253,
+          "years": "2007–2016"
+        },
+        {
+          "name": "Robert Lewandowski",
+          "pos": "ST",
+          "role": "starter",
+          "apps": 187,
+          "years": "2010–2014"
+        },
+        {
+          "name": "Pierre-Emerick Aubameyang",
+          "pos": "LW",
+          "role": "starter",
+          "apps": 213,
+          "years": "2013–2018",
+          "rarity": 25.0
+        }
+      ]
+    },
+    {
+      "id": "2011-pl-man-city",
+      "date": "2011-10-23",
+      "competition": "Premier League",
+      "team": "Manchester City",
+      "opponent": "Manchester United",
+      "result": "6-1",
+      "formation": "4-2-3-1",
+      "verification": {
+        "xi": "verified",
+        "subs_used": "verified"
+      },
+      "sources": [
+        "ESPN line-ups: https://www.espn.com/soccer/lineups/_/gameId/317936",
+        "Wikipedia line-up table: https://en.wikipedia.org/wiki/Manchester_United_F.C._1–6_Manchester_City_F.C."
+      ],
+      "flags": [
+        "XI, positions and every substitution cross-checked: Wikipedia line-up table + ESPN line-ups",
+        "Repeated positions ordered right to left as in the Wikipedia table / official pitch diagram",
+        "Seed rarity for players new to puzzles derived from Wikipedia fame (sitelinks)",
+        "Agüero off at 76' (ESPN; Wikipedia has 75' for Agüero but 76' for Nasri coming on)"
+      ],
+      "squad": [
+        {
+          "name": "Joe Hart",
+          "pos": "GK",
+          "role": "starter"
+        },
+        {
+          "name": "Micah Richards",
+          "pos": "RB",
+          "role": "starter",
+          "rarity": 8.0
+        },
+        {
+          "name": "Vincent Kompany",
+          "pos": "CB",
+          "role": "starter"
+        },
+        {
+          "name": "Joleon Lescott",
+          "pos": "CB",
+          "role": "starter"
+        },
+        {
+          "name": "Gaël Clichy",
+          "pos": "LB",
+          "role": "starter"
+        },
+        {
+          "name": "Yaya Touré",
+          "pos": "DM",
+          "role": "starter"
+        },
+        {
+          "name": "Gareth Barry",
+          "pos": "DM",
+          "role": "starter"
+        },
+        {
+          "name": "James Milner",
+          "pos": "RW",
+          "role": "starter",
+          "off": 89
+        },
+        {
+          "name": "David Silva",
+          "pos": "CAM",
+          "role": "starter"
+        },
+        {
+          "name": "Mario Balotelli",
+          "pos": "LW",
+          "role": "starter",
+          "off": 70
+        },
+        {
+          "name": "Sergio Agüero",
+          "pos": "ST",
+          "role": "starter",
+          "off": 76
+        },
+        {
+          "name": "Edin Džeko",
+          "pos": "FW",
+          "role": "sub_used",
+          "on": 70,
+          "for": "Mario Balotelli"
+        },
+        {
+          "name": "Samir Nasri",
+          "pos": "MF",
+          "role": "sub_used",
+          "on": 76,
+          "for": "Sergio Agüero"
+        },
+        {
+          "name": "Aleksandar Kolarov",
+          "pos": "DF",
+          "role": "sub_used",
+          "on": 89,
+          "for": "James Milner",
+          "rarity": 9.0
+        }
+      ]
+    },
+    {
+      "id": "alltime-eng",
+      "kind": "all_time",
+      "competition": "All-time XI",
+      "team": "England",
+      "basis": "Most caps · players since 2000",
+      "formation": "4-3-3",
+      "verification": {
+        "xi": "single_source"
+      },
+      "sources": [
+        "Wikipedia: https://en.wikipedia.org/wiki/List_of_England_international_footballers"
+      ],
+      "flags": [
+        "Selection: top GK, 4 defenders, 3 midfielders, 3 forwards by caps among players with the team after 2000 (career totals; ties broken by the later career end). Arranged right to left on the pitch by usual role.",
+        "Counts as of December 2026 from the Wikipedia list: Jordan Pickford 94, Gary Neville 85, Kyle Walker 96, John Stones 94, Ashley Cole 107, David Beckham 115, Steven Gerrard 114, Frank Lampard 106, Michael Owen 89, Harry Kane 127, Wayne Rooney 120"
+      ],
+      "squad": [
+        {
+          "name": "Jordan Pickford",
+          "pos": "GK",
+          "role": "starter",
+          "apps": 94,
+          "years": "2017–2026"
+        },
+        {
+          "name": "Gary Neville",
+          "pos": "RB",
+          "role": "starter",
+          "apps": 85,
+          "years": "1995–2007",
+          "rarity": 25.0,
+          "short": "G. Neville"
+        },
+        {
+          "name": "Kyle Walker",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 96,
+          "years": "2011–2025"
+        },
+        {
+          "name": "John Stones",
+          "pos": "CB",
+          "role": "starter",
+          "apps": 94,
+          "years": "2014–2026"
+        },
+        {
+          "name": "Ashley Cole",
+          "pos": "LB",
+          "role": "starter",
+          "apps": 107,
+          "years": "2001–2014",
+          "short": "A. Cole"
+        },
+        {
+          "name": "David Beckham",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 115,
+          "years": "1996–2009",
+          "rarity": 45.0
+        },
+        {
+          "name": "Steven Gerrard",
+          "pos": "DM",
+          "role": "starter",
+          "apps": 114,
+          "years": "2000–2014"
+        },
+        {
+          "name": "Frank Lampard",
+          "pos": "CM",
+          "role": "starter",
+          "apps": 106,
+          "years": "1999–2014"
+        },
+        {
+          "name": "Michael Owen",
+          "pos": "RW",
+          "role": "starter",
+          "apps": 89,
+          "years": "1998–2008",
+          "rarity": 35.0
+        },
+        {
+          "name": "Harry Kane",
+          "pos": "ST",
+          "role": "starter",
+          "apps": 127,
+          "years": "2015–2026"
+        },
+        {
+          "name": "Wayne Rooney",
+          "pos": "LW",
+          "role": "starter",
+          "apps": 120,
+          "years": "2003–2018"
         }
       ]
     },

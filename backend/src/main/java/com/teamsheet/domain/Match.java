@@ -15,7 +15,14 @@ public class Match {
     @Id
     private String id;
 
-    @Column(name = "match_date", nullable = false)
+    /** "match" (a real game) or "all_time" (a club's/country's all-time XI: no date, opponent, result or subs). */
+    @Column(nullable = false)
+    private String kind;
+
+    /** All-time XI only: the rule shown instead of a scoreline, e.g. "Most Premier League appearances". */
+    private String basis;
+
+    @Column(name = "match_date")
     private LocalDate matchDate;
 
     @Column(nullable = false)
@@ -24,10 +31,8 @@ public class Match {
     @Column(nullable = false)
     private String team;
 
-    @Column(nullable = false)
     private String opponent;
 
-    @Column(nullable = false)
     private String result;
 
     @Column(nullable = false)
@@ -50,6 +55,8 @@ public class Match {
     protected Match() {}
 
     public String getId() { return id; }
+    public String getKind() { return kind; }
+    public String getBasis() { return basis; }
     public LocalDate getMatchDate() { return matchDate; }
     public String getCompetition() { return competition; }
     public String getTeam() { return team; }
